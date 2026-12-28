@@ -36,17 +36,69 @@ Desde 2021 estoy de vuelta en Chile, y he reemplazando casi toda mi instrumentac
 
 \introTetrax
 
-\section{Entradas}
+Tiene cuatro barras de madera que se tocan presionándolas, y cada una hace sonar su propio oscilador. Es el hermano grave del Sidrax: la descripción de la tienda Patch-Point lo recomienda para bajos funk y timbres complejos, y deja las melodías dulces para el Sidrax. El texto original está en los anexos.
 
-Fuente de poder
+\section{Barras}
 
-Batería de 9V DC
+El Tetrax se toca con el gesto, no con teclas que solo prenden y apagan notas. Presionar una barra hace sonar su oscilador, y soltarla también es parte del sonido: cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla.
 
-4 perillas
+Cada barra tiene un deslizador, que es la afinación fina de su oscilador. No hay notas marcadas, así que se afina de oído.
 
-\section{Salidas}
+\section{Perillas}
 
-Audio stereo
+Las cuatro perillas son principales, es decir, afectan a los cuatro osciladores a la vez. Las dos de la izquierda son de tono, y las dos de la derecha son de caos.
+
+Son dos de cada una por la forma de la onda. Un triángulo sube y después baja, y el Tetrax permite ajustar la subida y la bajada por separado: en cada par, una perilla controla la subida y la otra la bajada. Si ambas duran lo mismo, la onda es un triángulo parejo. Si una es mucho más rápida que la otra, la onda se acerca a un diente de sierra, con un timbre más brillante. Por eso, mover una sola perilla de tono cambia la altura y también el timbre.
+
+Las perillas de caos aumentan de a poco la modulación entre los osciladores, y llevan el sonido desde tonos puros hasta el ruido.
+
+\section{Conectores}
+
+Entre las barras hay 28 conectores banana: seis por cada oscilador y cuatro principales. El color indica qué hace cada uno. Los colores fríos son entradas y los cálidos son salidas.
+
+\begin{center}
+\begin{tabular}{llcl}
+\textbf{Color} & \textbf{Dirección} & \textbf{Cantidad} & \textbf{Función} \\
+\hline
+Gris & entrada & 4 & control externo de las perillas \\
+Azul & entrada & 4 & modulación de frecuencia (FM) \\
+Verde & entrada & 8 & glitch \\
+Rojo & salida & 4 & onda triangular del oscilador \\
+Naranjo & salida & 8 & gesto de presionar o soltar \\
+\end{tabular}
+\end{center}
+
+Los grises funcionan en paralelo con las perillas, y siguen su mismo orden: tono a la izquierda y caos a la derecha.
+
+Cada oscilador tiene dos verdes. Un oscilador de este tipo sube hasta un límite, baja hasta otro, y vuelve a empezar. Las entradas glitch conectan esos límites a la salida de otro oscilador, una idea inspirada en el circuit bending.
+
+Cada oscilador tiene también dos naranjos: uno entrega un voltaje al presionar la barra y el otro al soltarla. Aquí los llamo gesto0 y gesto1, sin decir cuál es cuál, porque puede cambiar de un instrumento a otro. Lo mejor es probarlos en el propio.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.65\textwidth]{imagenes/tetrax-conectores.png}
+\caption{Conectores y perillas del Tetrax. Los nombres son míos, no del fabricante, y se cuentan desde 0. Los nombres en fondo oscuro son salidas, y cada franja gris agrupa una sección: los controles principales o un oscilador.}
+\label{fig:tetrax-conectores}
+\end{figure}
+
+Bajo la fila de grises, cada columna corresponde a un oscilador, como muestra la figura \ref{fig:tetrax-conectores}. Todas repiten el mismo orden de colores, pero cada una parte un lugar más adelante que la anterior, y así se forman las diagonales. Esto deja entradas al lado de salidas, y permite parchar con los dedos: con piezas de metal puestas en los conectores, la mano hace de cable.
+
+\section{Parches para empezar}
+
+Todos usan un solo cable, desde una salida hacia una entrada:
+
+\begin{itemize}
+	\item De un rojo al azul de otro oscilador: un oscilador modula la frecuencia del otro.
+	\item De un naranjo al azul de otro oscilador: el gesto en una barra mueve la altura de otra.
+	\item De un naranjo a un gris de la derecha: el gesto en una barra controla el caos.
+	\item De un rojo a un verde de otro oscilador: glitch.
+\end{itemize}
+
+\section{Audio y alimentación}
+
+La salida de audio es estéreo, por un conector minijack en la parte de atrás.
+
+Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm. Muchas fuentes para pedales de guitarra tienen el centro negativo, así que conviene revisar la polaridad antes de conectar.
 
 \chapter{Sidrax}
 
