@@ -18,7 +18,7 @@ notas: >-
   Órgano de cuatro barras de madera. Cada barra se presiona para hacer sonar
   su propio oscilador. La onda es un triángulo cuya subida y bajada se ajustan
   por separado, y de ahí viene su timbre: por eso hay dos perillas principales de
-  tono y dos de caos. Los colores fríos (azul, verde, gris) son entradas y los
+  altura y dos de caos. Los colores fríos (azul, verde, gris) son entradas y los
   cálidos (rojo, naranjo) son salidas. Son 28 conectores banana: 6 por barra
   y 4 principales.
 
@@ -85,20 +85,20 @@ secciones:
   # En cada par, una perilla ajusta la subida del triángulo y la otra la bajada.
   # Cada conector gris es una entrada en paralelo con su perilla.
   # En el panel, tanto en las perillas como en los conectores grises, los dos de
-  # la izquierda son de tono y los dos de la derecha son de caos.
+  # la izquierda son de altura y los dos de la derecha son de caos.
   principal:
     tipo: control principal
     notas: >-
       El caos aumenta de a poco la modulación entre los osciladores, y lleva
       el sonido desde tonos puros hasta ruido.
     controles:
-      tono0: {tipo: perilla}
-      tono1: {tipo: perilla}
+      altura0: {tipo: perilla}
+      altura1: {tipo: perilla}
       caos0: {tipo: perilla}
       caos1: {tipo: perilla}
     conectores:
-      cv_tono0: {clase: banana, color: gris, direccion: entrada}
-      cv_tono1: {clase: banana, color: gris, direccion: entrada}
+      cv_altura0: {clase: banana, color: gris, direccion: entrada}
+      cv_altura1: {clase: banana, color: gris, direccion: entrada}
       cv_caos0: {clase: banana, color: gris, direccion: entrada}
       cv_caos1: {clase: banana, color: gris, direccion: entrada}
 
@@ -106,7 +106,7 @@ secciones:
     tipo: salida de audio
     notas: Cada barra suena en un canal al presionarla y en el otro al soltarla.
     conectores:
-      estereo: {clase: minijack estéreo, direccion: salida, notas: en la parte de atrás}
+      estereo: {clase: 'TRS estéreo de 1/8"', direccion: salida, notas: en la parte de atrás}
 
   alimentacion:
     tipo: alimentación
@@ -126,12 +126,12 @@ interfaz:
   # adelante que la anterior, y por eso los colores forman diagonales.
   # En ese orden, el primer naranjo es gesto0 y el primer verde es glitch0.
   - matriz:
-      - [principal.cv_tono0, principal.cv_tono1, principal.cv_caos0, principal.cv_caos1]
+      - [principal.cv_altura0, principal.cv_altura1, principal.cv_caos0, principal.cv_caos1]
       - [osc0.triangulo, osc1.fm, osc2.gesto0, osc3.glitch0]
       - [osc0.fm, osc1.gesto0, osc2.glitch0, osc3.gesto1]
       - [osc0.gesto0, osc1.glitch0, osc2.gesto1, osc3.glitch1]
       - [osc0.glitch0, osc1.gesto1, osc2.glitch1, osc3.triangulo]
       - [osc0.gesto1, osc1.glitch1, osc2.triangulo, osc3.fm]
       - [osc0.glitch1, osc1.triangulo, osc2.fm, osc3.gesto0]
-  # Abajo, dos perillas a cada lado de la matriz: tono a la izquierda, caos a la derecha.
-  - fila: [principal.tono0, principal.tono1, principal.caos0, principal.caos1]
+  # Abajo, dos perillas a cada lado de la matriz: altura a la izquierda, caos a la derecha.
+  - fila: [principal.altura0, principal.altura1, principal.caos0, principal.caos1]

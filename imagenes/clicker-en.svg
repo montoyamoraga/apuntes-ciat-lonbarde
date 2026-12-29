@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 700" width="488" height="700" font-family="Helvetica, Arial, sans-serif">
+<title>Clicker · Ciat-Lonbarde</title>
+<rect width="488" height="700" fill="#ffffff"/>
+<text x="244" y="42" font-size="18" font-weight="bold" fill="#222222" text-anchor="middle">Clicker · Ciat-Lonbarde</text>
+<rect x="25" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
+<text x="68" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voice0</text>
+<rect x="113" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
+<text x="156" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voice0</text>
+<rect x="201" y="62" width="86" height="359" rx="8" fill="#dfe4e9"/>
+<text x="244" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">center</text>
+<rect x="289" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
+<text x="332" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voice1</text>
+<rect x="377" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
+<text x="420" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voice1</text>
+<rect x="29" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="110" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="68" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv0</text>
+<rect x="117" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="110" r="20" fill="#222222"/><line x1="156" y1="104" x2="156" y2="93" stroke="#ffffff" stroke-width="3"/>
+<text x="156" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob0</text>
+<rect x="205" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="110" r="17" fill="#222222" stroke="#222222"/><circle cx="244" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="244" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">ground</text>
+<rect x="293" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="110" r="20" fill="#222222"/><line x1="332" y1="104" x2="332" y2="93" stroke="#ffffff" stroke-width="3"/>
+<text x="332" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob0</text>
+<rect x="381" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="420" cy="110" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="420" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="420" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv0</text>
+<rect x="29" y="166" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="196" r="17" fill="#d0263a" stroke="#222222"/><circle cx="68" cy="196" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="221" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="232" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">output0</text>
+<rect x="205" y="166" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="196" r="20" fill="#222222"/><line x1="244" y1="190" x2="244" y2="179" stroke="#ffffff" stroke-width="3"/>
+<text x="244" y="232" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob0</text>
+<rect x="381" y="166" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="420" cy="196" r="17" fill="#d0263a" stroke="#222222"/><circle cx="420" cy="196" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="386" y="221" width="68" height="15" rx="3" fill="#222222"/><text x="420" y="232" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">output0</text>
+<rect x="29" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="282" r="17" fill="#d0263a" stroke="#222222"/><circle cx="68" cy="282" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="307" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="318" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">output1</text>
+<rect x="117" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="282" r="20" fill="#222222"/><line x1="156" y1="276" x2="156" y2="265" stroke="#ffffff" stroke-width="3"/>
+<text x="156" y="318" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob1</text>
+<rect x="293" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="282" r="20" fill="#222222"/><line x1="332" y1="276" x2="332" y2="265" stroke="#ffffff" stroke-width="3"/>
+<text x="332" y="318" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob1</text>
+<rect x="381" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="420" cy="282" r="17" fill="#d0263a" stroke="#222222"/><circle cx="420" cy="282" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="386" y="307" width="68" height="15" rx="3" fill="#222222"/><text x="420" y="318" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">output1</text>
+<rect x="29" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="368" r="17" fill="#2fa565" stroke="#222222"/><circle cx="68" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="404" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">trigger</text>
+<rect x="117" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="368" r="17" fill="#d0263a" stroke="#222222"/><circle cx="156" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="122" y="393" width="68" height="15" rx="3" fill="#222222"/><text x="156" y="404" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">output2</text>
+<rect x="205" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="368" r="20" fill="#222222"/><line x1="244" y1="362" x2="244" y2="351" stroke="#ffffff" stroke-width="3"/>
+<text x="244" y="404" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob1</text>
+<rect x="293" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="368" r="17" fill="#d0263a" stroke="#222222"/><circle cx="332" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="298" y="393" width="68" height="15" rx="3" fill="#222222"/><text x="332" y="404" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">output2</text>
+<rect x="381" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="420" cy="368" r="17" fill="#2fa565" stroke="#222222"/><circle cx="420" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="420" y="404" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">trigger</text>
+<rect x="29" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="454" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="68" cy="454" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv1</text>
+<rect x="117" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="454" r="20" fill="#222222"/><line x1="156" y1="448" x2="156" y2="437" stroke="#ffffff" stroke-width="3"/>
+<text x="156" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob2</text>
+<rect x="293" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="454" r="20" fill="#222222"/><line x1="332" y1="448" x2="332" y2="437" stroke="#ffffff" stroke-width="3"/>
+<text x="332" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">knob2</text>
+<rect x="381" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="420" cy="454" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="420" cy="454" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="420" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv1</text>
+<rect x="117" y="530" width="78" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="120" y="542" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="156" y="559" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">button</text>
+<text x="156" y="586" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">voice0</text><text x="156" y="600" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">manual</text>
+<rect x="205" y="530" width="78" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="208" y="542" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="244" y="559" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">button</text>
+<text x="244" y="586" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">center</text><text x="244" y="600" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">mode</text>
+<rect x="293" y="530" width="78" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="296" y="542" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="332" y="559" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">button</text>
+<text x="332" y="586" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">voice1</text><text x="332" y="600" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">manual</text>
+<text x="244" y="640" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">name on dark background: output</text>
+<text x="244" y="658" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">not in the drawing: audio.stereo, power.battery,</text>
+<text x="244" y="673" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">power.supply</text>
+</svg>

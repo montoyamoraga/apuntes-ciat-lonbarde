@@ -1,0 +1,92 @@
+# Clicker, de Ciat-Lonbarde.
+#
+# Fuentes, descripciones de tiendas y prensa:
+#   https://patch-point.com/products/clicker
+#   https://synthanatomy.com/2024/11/ciat-lonbarde-clicker-new-experimental-mouse-on-mars-synth-for-microsecond-orchestra.html
+# y fotos, con los conectores en el mismo orden:
+#   https://signalsounds.eu/ciat-lonbarde-clicker-dual-voice-desktop-synthesiser/
+#   https://www.bonedo.de/artikel/ciat-lonbarde-clicker-synthesizer-entstanden-mit-jan-st-werner/
+#
+# Los nombres de secciones, conectores y controles son nuestros.
+#
+# Las perillas, las salidas y las entradas cv van numeradas de arriba hacia
+# abajo. El número solo indica posición: las fuentes no dicen qué hace cada una.
+#
+# Por revisar con el instrumento en la mano:
+#   - qué hace cada perilla, y si las dos del centro son la modulación cruzada
+#   - qué entrega cada salida, y por qué una es de un rojo más oscuro
+#   - polaridad y medida del conector de la fuente de poder
+#   - rangos de voltaje de los conectores banana
+instrumento: Clicker
+fabricante: Ciat-Lonbarde
+notas: >-
+  Sintetizador de dos voces para sonidos muy breves, creado por Peter Blasser
+  a partir de una idea de Jan St. Werner. Los dos lados son iguales, en espejo.
+  Los conectores azules y verdes son entradas, los rojos son salidas y el negro
+  es la tierra común. Son 13 conectores banana: 6 por voz y la tierra. Al centro
+  del panel hay una luz que indica el modo: prendida en modo música, apagada
+  en modo click.
+
+secciones:
+  voz0:
+    tipo: voz
+    notas: Lado izquierdo. Tiene además un generador de envolvente AD y un ringler, sin conectores propios identificados.
+    controles:
+      perilla0: {tipo: perilla}
+      perilla1: {tipo: perilla}
+      perilla2: {tipo: perilla}
+      manual: {tipo: boton, gesto: presion, notas: "disparo manual, en el borde delantero"}
+    conectores:
+      cv0: {clase: banana, color: azul, direccion: entrada}
+      cv1: {clase: banana, color: azul, direccion: entrada}
+      disparo: {clase: banana, color: verde, direccion: entrada}
+      salida0: {clase: banana, color: rojo, direccion: salida}
+      salida1: {clase: banana, color: rojo, direccion: salida}
+      salida2: {clase: banana, color: rojo, direccion: salida, notas: rojo más oscuro que los otros dos}
+
+  voz1:
+    tipo: voz
+    notas: Lado derecho. Tiene además un generador de envolvente AD y un ringler, sin conectores propios identificados.
+    controles:
+      perilla0: {tipo: perilla}
+      perilla1: {tipo: perilla}
+      perilla2: {tipo: perilla}
+      manual: {tipo: boton, gesto: presion, notas: "disparo manual, en el borde delantero"}
+    conectores:
+      cv0: {clase: banana, color: azul, direccion: entrada}
+      cv1: {clase: banana, color: azul, direccion: entrada}
+      disparo: {clase: banana, color: verde, direccion: entrada}
+      salida0: {clase: banana, color: rojo, direccion: salida}
+      salida1: {clase: banana, color: rojo, direccion: salida}
+      salida2: {clase: banana, color: rojo, direccion: salida, notas: rojo más oscuro que los otros dos}
+
+  centro:
+    tipo: controles compartidos
+    controles:
+      perilla0: {tipo: perilla}
+      perilla1: {tipo: perilla}
+      modo: {tipo: boton, gesto: presion, notas: "botón azul, cambia entre los modos click y música, y prende o apaga la luz; en el borde delantero"}
+    conectores:
+      tierra: {clase: banana, color: negro, direccion: ninguna, notas: tierra común}
+
+  audio:
+    tipo: salida de audio
+    conectores:
+      estereo: {clase: 'TRS estéreo de 1/8"', direccion: salida, notas: "en la parte de atrás, al lado de la fuente de poder"}
+
+  alimentacion:
+    tipo: alimentación
+    conectores:
+      bateria: {clase: broche de batería de 9 V, direccion: entrada, notas: en el costado derecho}
+      fuente: {clase: conector DC, direccion: entrada, notas: "12 V, en la parte de atrás, lejos de quien toca"}
+
+interfaz:
+  # Vista de quien toca, con la fuente de poder atrás y los botones adelante. El espacio vacío al centro es la luz.
+  - matriz:
+      - [voz0.cv0, voz0.perilla0, centro.tierra, voz1.perilla0, voz1.cv0]
+      - [voz0.salida0, null, centro.perilla0, null, voz1.salida0]
+      - [voz0.salida1, voz0.perilla1, null, voz1.perilla1, voz1.salida1]
+      - [voz0.disparo, voz0.salida2, centro.perilla1, voz1.salida2, voz1.disparo]
+      - [voz0.cv1, voz0.perilla2, null, voz1.perilla2, voz1.cv1]
+  # Los tres botones están en el borde delantero.
+  - fila: [voz0.manual, centro.modo, voz1.manual]

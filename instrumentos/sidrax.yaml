@@ -20,7 +20,7 @@ fabricante: Ciat-Lonbarde
 notas: >-
   Órgano de siete barras de madera. Cada barra se presiona para hacer sonar
   su propio oscilador, de onda triangular. A diferencia del Tetrax, tiene una
-  sola perilla principal de tono y una sola de caos. Los colores fríos (azul,
+  sola perilla principal de altura y una sola de caos. Los colores fríos (azul,
   verde, gris) son entradas y los cálidos (rojo, naranjo) son salidas. Son 44
   conectores banana: 6 por barra y 2 principales.
 
@@ -124,7 +124,7 @@ secciones:
 
   # Afecta a los siete osciladores a la vez.
   # Cada conector gris es una entrada en paralelo con su perilla.
-  # En el panel, tanto en las perillas como en los conectores grises, tono está
+  # En el panel, tanto en las perillas como en los conectores grises, altura está
   # a la izquierda y caos a la derecha.
   principal:
     tipo: control principal
@@ -132,17 +132,17 @@ secciones:
       El caos aumenta de a poco la modulación entre los osciladores, y lleva
       el sonido desde triángulos puros hasta ruido.
     controles:
-      tono: {tipo: perilla}
+      altura: {tipo: perilla}
       caos: {tipo: perilla}
     conectores:
-      cv_tono: {clase: banana, color: gris, direccion: entrada}
+      cv_altura: {clase: banana, color: gris, direccion: entrada}
       cv_caos: {clase: banana, color: gris, direccion: entrada}
 
   audio:
     tipo: salida de audio
     notas: Cada barra suena en un canal al presionarla y en el otro al soltarla.
     conectores:
-      estereo: {clase: minijack estéreo, direccion: salida, notas: en la parte de atrás}
+      estereo: {clase: 'TRS estéreo de 1/8"', direccion: salida, notas: en la parte de atrás}
 
   alimentacion:
     tipo: alimentación
@@ -167,12 +167,12 @@ interfaz:
   # verde, naranjo, verde. Después del rojo, el primer naranjo es gesto0 y el
   # primer verde es glitch0.
   - matriz:
-      - [principal.cv_tono, null, null, null, null, null, null, null, principal.cv_caos]
+      - [principal.cv_altura, null, null, null, null, null, null, null, principal.cv_caos]
       - [osc0.glitch0, osc1.gesto1, osc2.glitch1, null, null, osc3.triangulo, osc4.fm, osc5.gesto0, osc6.glitch0]
       - [osc0.gesto1, osc1.glitch1, osc2.triangulo, osc3.fm, null, null, osc4.gesto0, osc5.glitch0, osc6.gesto1]
       - [osc0.glitch1, osc1.triangulo, osc2.fm, null, null, osc3.gesto0, osc4.glitch0, osc5.gesto1, osc6.glitch1]
       - [osc0.triangulo, osc1.fm, osc2.gesto0, osc3.glitch0, null, null, osc4.gesto1, osc5.glitch1, osc6.triangulo]
       - [osc0.fm, osc1.gesto0, osc2.glitch0, null, null, osc3.gesto1, osc4.glitch1, osc5.triangulo, osc6.fm]
       - [osc0.gesto0, osc1.glitch0, osc2.gesto1, osc3.glitch1, null, null, osc4.triangulo, osc5.fm, osc6.gesto0]
-  # Una perilla bajo cada grupo, en los extremos: tono a la izquierda, caos a la derecha.
-  - fila: [principal.tono, null, null, null, null, null, null, null, principal.caos]
+  # Una perilla bajo cada grupo, en los extremos: altura a la izquierda, caos a la derecha.
+  - fila: [principal.altura, null, null, null, null, null, null, null, principal.caos]

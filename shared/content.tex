@@ -7,7 +7,7 @@
     \vfill
 	{\huge\bfseries \docTitle\par}
 	\vspace{2cm}
-	{\Large Aarón Montoya Moraga\par}
+	{\Large \docAutor\par}
     \vfill
 	{\large \today\par}
 \end{titlepage}
@@ -20,15 +20,7 @@
 
 \introText
 
-En este documento se presentan los instrumentos de la serie Ciat-Lonbarde.
-
-La primera vez que 
-
-La primera vez que los vi en vivo fue en la tienda Control en Brooklyn, New York. En esa época estaba concentrándome en una mezcla de tocar instrumentos de cuerda con pedales, y a través de eso, 
-
-Luego entré a estudiar un postgrado a MIT Media Lab, donde conocí a Will Freudenheim, 
-
-Desde 2021 estoy de vuelta en Chile, y he reemplazando casi toda mi instrumentación en vivo por los instrumentos de Ciat-Lonbarde, y en ese proceso, he investigado mucho sobre ellos, y estos apuntes es mi forma de documentar y compartir este proceso.
+\introPresentacion
 
 \newpage
 
@@ -36,146 +28,118 @@ Desde 2021 estoy de vuelta en Chile, y he reemplazando casi toda mi instrumentac
 
 \introTetrax
 
-Tiene cuatro barras de madera que se tocan presionándolas, y cada una hace sonar su propio oscilador. Es el hermano grave del Sidrax: la descripción de la tienda Patch-Point lo recomienda para bajos funk y timbres complejos, y deja las melodías dulces para el Sidrax. El texto original está en los anexos.
+\tetraxDescripcion
 
-\section{Barras}
+\section{\tituloBarras}
 
-El Tetrax se toca con el gesto, no con teclas que solo prenden y apagan notas. Presionar una barra hace sonar su oscilador, y soltarla también es parte del sonido: cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla.
+\tetraxBarras
 
-Cada barra tiene un deslizador, que es la afinación fina de su oscilador. No hay notas marcadas, así que se afina de oído.
+\section{\tituloPerillas}
 
-\section{Perillas}
+\tetraxPerillas
 
-Las cuatro perillas son principales, es decir, afectan a los cuatro osciladores a la vez. Las dos de la izquierda son de tono, y las dos de la derecha son de caos.
+\section{\tituloConectores}
 
-Son dos de cada una por la forma de la onda. Un triángulo sube y después baja, y el Tetrax permite ajustar la subida y la bajada por separado: en cada par, una perilla controla la subida y la otra la bajada. Si ambas duran lo mismo, la onda es un triángulo parejo. Si una es mucho más rápida que la otra, la onda se acerca a un diente de sierra, con un timbre más brillante. Por eso, mover una sola perilla de tono cambia la altura y también el timbre.
-
-Las perillas de caos aumentan de a poco la modulación entre los osciladores, y llevan el sonido desde tonos puros hasta el ruido.
-
-\section{Conectores}
-
-Entre las barras hay 28 conectores banana: seis por cada oscilador y cuatro principales. El color indica qué hace cada uno. Los colores fríos son entradas y los cálidos son salidas.
+\tetraxConectores
 
 \begin{center}
 \begin{tabular}{llcl}
-\textbf{Color} & \textbf{Dirección} & \textbf{Cantidad} & \textbf{Función} \\
+\textbf{\tablaColor} & \textbf{\tablaDireccion} & \textbf{\tablaCantidad} & \textbf{\tablaFuncion} \\
 \hline
-Gris & entrada & 4 & control externo de las perillas \\
-Azul & entrada & 4 & modulación de frecuencia (FM) \\
-Verde & entrada & 8 & glitch \\
-Rojo & salida & 4 & onda triangular del oscilador \\
-Naranjo & salida & 8 & gesto de presionar o soltar \\
+\colorGris & \direccionEntrada & 4 & \funcionGris \\
+\colorAzul & \direccionEntrada & 4 & \funcionAzul \\
+\colorVerde & \direccionEntrada & 8 & \funcionVerde \\
+\colorRojo & \direccionSalida & 4 & \funcionRojo \\
+\colorNaranjo & \direccionSalida & 8 & \funcionNaranjo \\
 \end{tabular}
 \end{center}
 
-Los grises funcionan en paralelo con las perillas, y siguen su mismo orden: tono a la izquierda y caos a la derecha.
-
-Cada oscilador tiene dos verdes. Un oscilador de este tipo sube hasta un límite, baja hasta otro, y vuelve a empezar. Las entradas glitch conectan esos límites a la salida de otro oscilador, una idea inspirada en el circuit bending.
-
-Cada oscilador tiene también dos naranjos: uno entrega un voltaje al presionar la barra y el otro al soltarla. Aquí los llamo gesto0 y gesto1, sin decir cuál es cuál, porque puede cambiar de un instrumento a otro. Lo mejor es probarlos en el propio.
+\tetraxConectoresDetalle
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.65\textwidth]{imagenes/tetrax-conectores.png}
-\caption{Conectores y perillas del Tetrax. Los nombres son míos, no del fabricante, y se cuentan desde 0. Los nombres en fondo oscuro son salidas, y cada franja gris agrupa una sección: los controles principales o un oscilador.}
+\includegraphics[width=0.65\textwidth]{\imagenTetrax}
+\caption{\tetraxFigura}
 \label{fig:tetrax-conectores}
 \end{figure}
 
-Bajo la fila de grises, cada columna corresponde a un oscilador, como muestra la figura \ref{fig:tetrax-conectores}. Todas repiten el mismo orden de colores, pero cada una parte un lugar más adelante que la anterior, y así se forman las diagonales. Esto deja entradas al lado de salidas, y permite parchar con los dedos: con piezas de metal puestas en los conectores, la mano hace de cable.
+\tetraxDiagonales
 
-\section{Parches para empezar}
+\section{\tituloParches}
 
-Todos usan un solo cable, desde una salida hacia una entrada:
+\tetraxParchesIntro
 
 \begin{itemize}
-	\item De un rojo al azul de otro oscilador: un oscilador modula la frecuencia del otro.
-	\item De un naranjo al azul de otro oscilador: el gesto en una barra mueve la altura de otra.
-	\item De un naranjo a un gris de la derecha: el gesto en una barra controla el caos.
-	\item De un rojo a un verde de otro oscilador: glitch.
+	\item \tetraxParcheFm
+	\item \tetraxParcheAltura
+	\item \tetraxParcheCaos
+	\item \tetraxParcheGlitch
 \end{itemize}
 
-\section{Audio y alimentación}
+\section{\tituloAudio}
 
-La salida de audio es estéreo, por un conector minijack en la parte de atrás.
-
-Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm. Muchas fuentes para pedales de guitarra tienen el centro negativo, así que conviene revisar la polaridad antes de conectar.
+\tetraxAudio
 
 \chapter{Sidrax}
 
 \introSidrax
 
-Es el hermano melódico del Tetrax: tiene siete barras de madera en vez de cuatro, y cada una hace sonar su propio oscilador, de onda triangular. Según su descripción, tiene barras suficientes para construir melodías dulces, mientras el Tetrax se dedica a los bajos y a los timbres complejos. El texto original está en los anexos.
+\sidraxDescripcion
 
-Los dos comparten casi todo, así que este capítulo se concentra en lo que cambia.
+\section{\tituloBarras}
 
-\section{Barras}
+\sidraxBarras
 
-Funcionan como en el Tetrax. Cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla, y tiene un deslizador para la afinación fina de su oscilador.
+\section{\tituloPerillas}
 
-Con siete osciladores que se afinan por separado, el Sidrax permite armar una escala propia, con una nota por barra. Las siete barras van en grupos de dos, tres y dos, y los conectores ocupan los dos espacios que quedan entre los grupos.
+\sidraxPerillas
 
-\section{Perillas}
+\section{\tituloConectores}
 
-Son solo dos, y afectan a los siete osciladores a la vez: tono a la izquierda y caos a la derecha.
-
-Aquí está la gran diferencia con el Tetrax, que tiene dos de cada una para ajustar por separado la subida y la bajada de la onda. En el Sidrax, la perilla de tono es una sola y está dedicada a la altura.
-
-La perilla de caos aumenta de a poco la modulación entre los osciladores, y lleva el sonido desde triángulos puros hasta el ruido.
-
-\section{Conectores}
-
-Hay 44 conectores banana: seis por cada oscilador y dos principales. Los colores significan lo mismo que en el Tetrax.
+\sidraxConectores
 
 \begin{center}
 \begin{tabular}{llcl}
-\textbf{Color} & \textbf{Dirección} & \textbf{Cantidad} & \textbf{Función} \\
+\textbf{\tablaColor} & \textbf{\tablaDireccion} & \textbf{\tablaCantidad} & \textbf{\tablaFuncion} \\
 \hline
-Gris & entrada & 2 & control externo de las perillas \\
-Azul & entrada & 7 & modulación de frecuencia (FM) \\
-Verde & entrada & 14 & glitch \\
-Rojo & salida & 7 & onda triangular del oscilador \\
-Naranjo & salida & 14 & gesto de presionar o soltar \\
+\colorGris & \direccionEntrada & 2 & \funcionGris \\
+\colorAzul & \direccionEntrada & 7 & \funcionAzul \\
+\colorVerde & \direccionEntrada & 14 & \funcionVerde \\
+\colorRojo & \direccionSalida & 7 & \funcionRojo \\
+\colorNaranjo & \direccionSalida & 14 & \funcionNaranjo \\
 \end{tabular}
 \end{center}
 
-Los conectores están repartidos en dos grupos, que muestran las figuras \ref{fig:sidrax-izquierda} y \ref{fig:sidrax-derecha}. Cada grupo tiene arriba un gris, en paralelo con la perilla que está abajo.
-
-Cada columna corresponde a un oscilador, y todas repiten el mismo orden de colores que en el Tetrax: rojo, azul, naranjo, verde, naranjo, verde. También aquí cada columna parte en un lugar distinto, y se forman diagonales.
-
-El oscilador del medio, osc3, es especial, porque está repartido entre los dos grupos. Sus tres entradas son la última columna del grupo izquierdo, y sus tres salidas son la primera columna del grupo derecho.
-
-Igual que en el Tetrax, los dos naranjos de cada oscilador se llaman gesto0 y gesto1, sin decir cuál responde al presionar y cuál al soltar, porque puede cambiar de un instrumento a otro.
+\sidraxConectoresDetalle
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.65\textwidth]{imagenes/sidrax-conectores-izquierda.png}
-\caption{Grupo izquierdo de conectores del Sidrax, con la perilla de tono. Los nombres en fondo oscuro son salidas. De osc3 solo están las entradas.}
+\includegraphics[width=0.65\textwidth]{\imagenSidraxIzquierda}
+\caption{\sidraxFiguraIzquierda}
 \label{fig:sidrax-izquierda}
 \end{figure}
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.65\textwidth]{imagenes/sidrax-conectores-derecha.png}
-\caption{Grupo derecho de conectores del Sidrax, con la perilla de caos. De osc3 solo están las salidas.}
+\includegraphics[width=0.65\textwidth]{\imagenSidraxDerecha}
+\caption{\sidraxFiguraDerecha}
 \label{fig:sidrax-derecha}
 \end{figure}
 
-\section{Parches para empezar}
+\section{\tituloParches}
 
-Los parches del Tetrax también sirven aquí. Estos aprovechan que hay más barras:
+\sidraxParchesIntro
 
 \begin{itemize}
-	\item De un naranjo al gris de la izquierda: el gesto en una barra mueve la altura de todas.
-	\item De un naranjo al gris de la derecha: una barra controla el caos, y las otras seis quedan para la melodía.
-	\item De un rojo del grupo derecho a un azul del grupo izquierdo: una barra modula la frecuencia de otra al otro lado del instrumento.
-	\item De un rojo a un verde de osc3: glitch en la barra del medio.
+	\item \sidraxParcheAltura
+	\item \sidraxParcheCaos
+	\item \sidraxParcheFm
+	\item \sidraxParcheGlitch
 \end{itemize}
 
-\section{Audio y alimentación}
+\section{\tituloAudio}
 
-La salida de audio es estéreo, por un conector minijack en la parte de atrás.
-
-Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm, igual que el Tetrax. Algunos tienen además baterías internas, que son opcionales.
+\sidraxAudio
 
 \chapter{Quatrax}
 
@@ -190,6 +154,57 @@ Funciona con una batería de 9V, o con una fuente de poder de 12V con centro pos
 
 \chapter{Clicker}
 
+\introClicker
+
+\clickerDescripcion
+
+\section{\tituloBotones}
+
+\clickerBotones
+
+\section{\tituloPerillas}
+
+\clickerPerillas
+
+\section{\tituloConectores}
+
+\clickerConectores
+
+\begin{center}
+\begin{tabular}{llcl}
+\textbf{\tablaColor} & \textbf{\tablaDireccion} & \textbf{\tablaCantidad} & \textbf{\tablaFuncion} \\
+\hline
+\colorAzul & \direccionEntrada & 4 & \clickerFuncionAzul \\
+\colorVerde & \direccionEntrada & 2 & \clickerFuncionVerde \\
+\colorRojo & \direccionSalida & 6 & \clickerFuncionRojo \\
+\colorNegro & \direccionNinguna & 1 & \funcionNegro \\
+\end{tabular}
+\end{center}
+
+\clickerConectoresDetalle
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{\imagenClicker}
+\caption{\clickerFigura}
+\label{fig:clicker}
+\end{figure}
+
+\section{\tituloParches}
+
+\clickerParchesIntro
+
+\begin{itemize}
+	\item \clickerParcheDisparo
+	\item \clickerParcheCiclo
+	\item \clickerParcheCv
+	\item \clickerParcheGesto
+\end{itemize}
+
+\section{\tituloAudio}
+
+\clickerAudio
+
 \chapter{Peterlin}
 
 \chapter{Golden Section}
@@ -201,13 +216,13 @@ Funciona con una batería de 9V, o con una fuente de poder de 12V con centro pos
 \chapter{Cafe Quantum}
 
 
-\chapter{Anexos}
+\chapter{\tituloAnexos}
 
-\section{Textos de la web de Patch-Point}
+\section{\tituloPatchPoint}
 
-\subsection{Sobre Tetrax}
+\subsection{\sobre{} Tetrax}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-tetrax-organ}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-tetrax-organ}.
 
 Wood 4 voice analog square wave based bass synthesizer.
 
@@ -228,9 +243,9 @@ Comes with universal PSU.
 
 \newpage
 
-\subsection{Sobre Sidrax}
+\subsection{\sobre{} Sidrax}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-sidrax-organ}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-sidrax-organ}.
 
 Triangle to chaos 7 voice polyphonic touching wood synthesizer organ
 
@@ -253,17 +268,17 @@ Comes with universal 12v PSU
 
 \newpage
 
-\subsection{Sobre Quatrax}
+\subsection{\sobre{} Quatrax}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-quatrax-organ}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-quatrax-organ}.
 
 The Quatrax is a 14 voice polyphonic analog synthesizer, that accommodates a huge variety of sounds and expressive capabilities. It combines a new synth engine derived from two instruments: Sidrax and Tetrax, although it is based on principals of those two instruments, it is an entirely different sound engine of its own! 
 
 \newpage
 
-\subsection{Sobre Deerhorn}
+\subsection{\sobre{} Deerhorn}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-deerhorn}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-deerhorn}.
 
 Text by Peter Blasser
 
@@ -281,9 +296,9 @@ For coarse tuning of the antenna, two trimmer capacitors lie beneath every deerh
 
 \newpage
 
-\subsection{Sobre Plumbutter}
+\subsection{\sobre{} Plumbutter}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-plumbutter-2}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-plumbutter-2}.
 
 Drum and Drama Machine
 
@@ -306,9 +321,9 @@ Here's a cool Hainbach video jamming on it!
 
 \newpage
 
-\subsection{Sobre Rolzer}
+\subsection{\sobre{} Rolzer}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-rolzer}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-rolzer}.
 
 Ciat-Lonbarde Rolzer:
 
@@ -324,9 +339,9 @@ Connections may be stacked, and since all the plumbutter and rollzer outputs hav
 
 \newpage
 
-\subsection{Sobre Cocoquantus}
+\subsection{\sobre{} Cocoquantus}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/ciat-lonbarde-cocoquantus2}.
+\textoOriginal{} \url{https://patch-point.com/products/ciat-lonbarde-cocoquantus2}.
 
 Sampler, Modulator, Delay and Looper Modular Synthesizer.
 
@@ -347,9 +362,9 @@ Cocoquantus fast facts by Peter Blasser:
 
 \newpage
 
-\subsection{Sobre Clicker}
+\subsection{\sobre{} Clicker}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/clicker}.
+\textoOriginal{} \url{https://patch-point.com/products/clicker}.
 
 The Clicker is a dual voice synthesizer with 2 trigger inputs (accepting Ciat, standard trigger, or eurorack voltages), 2 manual trigger buttons, 1 music mode button to change between the two modes, 2 AD envelope generators, 2 ringlers (hordijk inspired ring modulator), with a cross modulation section. It excels at making incredibly short bursts of sound in click mode, and more melodic sounds in music mode.  Each side comprises of 2 CV inputs, 1 trigger input, and 3 CV outs. The common ground is the black jack top middle.  The LED distinguishes between the 2 modes.
 
@@ -365,9 +380,9 @@ Jan described this instrument as “an orchestra in a microsecond.” We think i
 
 \newpage
 
-\subsection{Sobre Peterlin}
+\subsection{\sobre{} Peterlin}
 
-Texto original extraído en mayo 2026 de \url{https://web.archive.org/web/20240917121115/https://patch-point.com/products/ciat-lonbarde-peterlin}.
+\textoOriginal{} \url{https://web.archive.org/web/20240917121115/https://patch-point.com/products/ciat-lonbarde-peterlin}.
 
 Ciat-Lonbarde makes a synthesizer inspired by Rob Hordijk's Benjolin
 
@@ -389,9 +404,9 @@ Technical Specs:
 
 \newpage
 
-\subsection{Sobre Golden Section}
+\subsection{\sobre{} Golden Section}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/golden-section}.
+\textoOriginal{} \url{https://patch-point.com/products/golden-section}.
 
 Presenting the Golden Section: 5 modules on one wood base (Peterlin, 2 x Gold, 2 x Section)
 
@@ -403,10 +418,10 @@ Section is a voltage sampler where the Green are the 2 inputs for the voltage sa
 
 \newpage
 
-\subsection{Sobre Cafeteria\textunderscore Mono}
+\subsection{\sobre{} Cafeteria\textunderscore Mono}
 
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/cafeteria_mono}.
+\textoOriginal{} \url{https://patch-point.com/products/cafeteria_mono}.
 
 The gilding on this Batch is Silver Gold.
 
@@ -416,9 +431,9 @@ digital processing and analog control * oscillators
 
 \newpage
 
-\subsection{Sobre Cafeteria\textunderscore Stereo}
+\subsection{\sobre{} Cafeteria\textunderscore Stereo}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/cafeteria_stereo}.
+\textoOriginal{} \url{https://patch-point.com/products/cafeteria_stereo}.
 
 The Cafeteria\_stereo is the ultimate edition of the cafe line.
 
@@ -470,9 +485,9 @@ Use your ears: Patch any orange point to a green banana and twiddle the knobs.
 
 \newpage
 
-\subsection{Sobre Cafe Quantum}
+\subsection{\sobre{} Cafe Quantum}
 
-Texto original extraído en mayo 2026 de \url{https://patch-point.com/products/cafe-quantum}.
+\textoOriginal{} \url{https://patch-point.com/products/cafe-quantum}.
 
 Now building.  Shipping 2 - 4 weeks 
 

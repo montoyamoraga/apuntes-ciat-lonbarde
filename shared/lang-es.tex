@@ -7,3 +7,217 @@
 \newcommand{\introTetrax}{Tetrax Organ es un instrumento de Ciat-Lonbarde, del tipo órgano.}
 
 \newcommand{\introSidrax}{Sidrax Organ es un instrumento de Ciat-Lonbarde, del tipo órgano.}
+
+% portada e introducción
+
+\newcommand{\docAutor}{Aarón Montoya Moraga}
+
+\newcommand{\introPresentacion}{En este documento se presentan los instrumentos de la serie Ciat-Lonbarde.
+
+La primera vez que 
+
+La primera vez que los vi en vivo fue en la tienda Control en Brooklyn, New York. En esa época estaba concentrándome en una mezcla de tocar instrumentos de cuerda con pedales, y a través de eso, 
+
+Luego entré a estudiar un postgrado a MIT Media Lab, donde conocí a Will Freudenheim, 
+
+Desde 2021 estoy de vuelta en Chile, y he reemplazando casi toda mi instrumentación en vivo por los instrumentos de Ciat-Lonbarde, y en ese proceso, he investigado mucho sobre ellos, y estos apuntes es mi forma de documentar y compartir este proceso.}
+
+% títulos que se repiten entre instrumentos
+
+\newcommand{\tituloBarras}{Barras}
+
+\newcommand{\tituloPerillas}{Perillas}
+
+\newcommand{\tituloConectores}{Conectores}
+
+\newcommand{\tituloBotones}{Botones}
+
+\newcommand{\tituloParches}{Parches para empezar}
+
+\newcommand{\tituloAudio}{Audio y alimentación}
+
+% tablas de conectores
+
+\newcommand{\tablaColor}{Color}
+
+\newcommand{\tablaDireccion}{Dirección}
+
+\newcommand{\tablaCantidad}{Cantidad}
+
+\newcommand{\tablaFuncion}{Función}
+
+\newcommand{\colorGris}{Gris}
+
+\newcommand{\colorAzul}{Azul}
+
+\newcommand{\colorVerde}{Verde}
+
+\newcommand{\colorRojo}{Rojo}
+
+\newcommand{\colorNaranjo}{Naranjo}
+
+\newcommand{\direccionEntrada}{entrada}
+
+\newcommand{\direccionSalida}{salida}
+
+\newcommand{\funcionGris}{control externo de las perillas}
+
+\newcommand{\funcionAzul}{modulación de frecuencia (FM)}
+
+\newcommand{\funcionVerde}{glitch}
+
+\newcommand{\funcionRojo}{onda triangular del oscilador}
+
+\newcommand{\funcionNaranjo}{gesto de presionar o soltar}
+
+% Tetrax
+
+\newcommand{\tetraxDescripcion}{Tiene cuatro barras de madera que se tocan presionándolas, y cada una hace sonar su propio oscilador. Es el hermano grave del Sidrax: la descripción de la tienda Patch-Point lo recomienda para bajos funk y timbres complejos, y deja las melodías dulces para el Sidrax. El texto original está en los anexos.}
+
+\newcommand{\tetraxBarras}{El Tetrax se toca con el gesto, no con teclas que solo prenden y apagan notas. Presionar una barra hace sonar su oscilador, y soltarla también es parte del sonido: cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla.
+
+Cada barra tiene un deslizador, que es la afinación fina de su oscilador. No hay notas marcadas, así que se afina de oído.}
+
+\newcommand{\tetraxPerillas}{Las cuatro perillas son principales, es decir, afectan a los cuatro osciladores a la vez. Las dos de la izquierda son de altura, y las dos de la derecha son de caos.
+
+Son dos de cada una por la forma de la onda. Un triángulo sube y después baja, y el Tetrax permite ajustar la subida y la bajada por separado: en cada par, una perilla controla la subida y la otra la bajada. Si ambas duran lo mismo, la onda es un triángulo parejo. Si una es mucho más rápida que la otra, la onda se acerca a un diente de sierra, con un timbre más brillante. Por eso, mover una sola perilla de altura cambia la altura y también el timbre.
+
+Las perillas de caos aumentan de a poco la modulación entre los osciladores, y llevan el sonido desde tonos puros hasta el ruido.}
+
+\newcommand{\tetraxConectores}{Entre las barras hay 28 conectores banana: seis por cada oscilador y cuatro principales. El color indica qué hace cada uno. Los colores fríos son entradas y los cálidos son salidas.}
+
+\newcommand{\tetraxConectoresDetalle}{Los grises funcionan en paralelo con las perillas, y siguen su mismo orden: altura a la izquierda y caos a la derecha.
+
+Cada oscilador tiene dos verdes. Un oscilador de este tipo sube hasta un límite, baja hasta otro, y vuelve a empezar. Las entradas glitch conectan esos límites a la salida de otro oscilador, una idea inspirada en el circuit bending.
+
+Cada oscilador tiene también dos naranjos: uno entrega un voltaje al presionar la barra y el otro al soltarla. Aquí los llamo gesto0 y gesto1, sin decir cuál es cuál, porque puede cambiar de un instrumento a otro. Lo mejor es probarlos en el propio.}
+
+\newcommand{\tetraxFigura}{Conectores y perillas del Tetrax. Los nombres son míos, no del fabricante, y se cuentan desde 0. Los nombres en fondo oscuro son salidas, y cada franja gris agrupa una sección: los controles principales o un oscilador.}
+
+\newcommand{\tetraxDiagonales}{Bajo la fila de grises, cada columna corresponde a un oscilador, como muestra la figura \ref{fig:tetrax-conectores}. Todas repiten el mismo orden de colores, pero cada una parte un lugar más adelante que la anterior, y así se forman las diagonales. Esto deja entradas al lado de salidas, y permite parchar con los dedos: con piezas de metal puestas en los conectores, la mano hace de cable.}
+
+\newcommand{\tetraxParchesIntro}{Todos usan un solo cable, desde una salida hacia una entrada:}
+
+\newcommand{\tetraxParcheFm}{De un rojo al azul de otro oscilador: un oscilador modula la frecuencia del otro.}
+
+\newcommand{\tetraxParcheAltura}{De un naranjo al azul de otro oscilador: el gesto en una barra mueve la altura de otra.}
+
+\newcommand{\tetraxParcheCaos}{De un naranjo a un gris de la derecha: el gesto en una barra controla el caos.}
+
+\newcommand{\tetraxParcheGlitch}{De un rojo a un verde de otro oscilador: glitch.}
+
+\newcommand{\tetraxAudio}{La salida de audio es estéreo, por un conector TRS de 1/8\textquotedbl{} en la parte de atrás.
+
+Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm. Muchas fuentes para pedales de guitarra tienen el centro negativo, así que conviene revisar la polaridad antes de conectar.}
+
+% Sidrax
+
+\newcommand{\sidraxDescripcion}{Es el hermano melódico del Tetrax: tiene siete barras de madera en vez de cuatro, y cada una hace sonar su propio oscilador, de onda triangular. Según su descripción, tiene barras suficientes para construir melodías dulces, mientras el Tetrax se dedica a los bajos y a los timbres complejos. El texto original está en los anexos.
+
+Los dos comparten casi todo, así que este capítulo se concentra en lo que cambia.}
+
+\newcommand{\sidraxBarras}{Funcionan como en el Tetrax. Cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla, y tiene un deslizador para la afinación fina de su oscilador.
+
+Con siete osciladores que se afinan por separado, el Sidrax permite armar una escala propia, con una nota por barra. Las siete barras van en grupos de dos, tres y dos, y los conectores ocupan los dos espacios que quedan entre los grupos.}
+
+\newcommand{\sidraxPerillas}{Son solo dos, y afectan a los siete osciladores a la vez: altura a la izquierda y caos a la derecha.
+
+Aquí está la gran diferencia con el Tetrax, que tiene dos de cada una para ajustar por separado la subida y la bajada de la onda. En el Sidrax hay una sola perilla de altura.
+
+La perilla de caos aumenta de a poco la modulación entre los osciladores, y lleva el sonido desde triángulos puros hasta el ruido.}
+
+\newcommand{\sidraxConectores}{Hay 44 conectores banana: seis por cada oscilador y dos principales. Los colores significan lo mismo que en el Tetrax.}
+
+\newcommand{\sidraxConectoresDetalle}{Los conectores están repartidos en dos grupos, que muestran las figuras \ref{fig:sidrax-izquierda} y \ref{fig:sidrax-derecha}. Cada grupo tiene arriba un gris, en paralelo con la perilla que está abajo.
+
+Cada columna corresponde a un oscilador, y todas repiten el mismo orden de colores que en el Tetrax: rojo, azul, naranjo, verde, naranjo, verde. También aquí cada columna parte en un lugar distinto, y se forman diagonales.
+
+El oscilador del medio, osc3, es especial, porque está repartido entre los dos grupos. Sus tres entradas son la última columna del grupo izquierdo, y sus tres salidas son la primera columna del grupo derecho.
+
+Igual que en el Tetrax, los dos naranjos de cada oscilador se llaman gesto0 y gesto1, sin decir cuál responde al presionar y cuál al soltar, porque puede cambiar de un instrumento a otro.}
+
+\newcommand{\sidraxFiguraIzquierda}{Grupo izquierdo de conectores del Sidrax, con la perilla de altura. Los nombres en fondo oscuro son salidas. De osc3 solo están las entradas.}
+
+\newcommand{\sidraxFiguraDerecha}{Grupo derecho de conectores del Sidrax, con la perilla de caos. De osc3 solo están las salidas.}
+
+\newcommand{\sidraxParchesIntro}{Los parches del Tetrax también sirven aquí. Estos aprovechan que hay más barras:}
+
+\newcommand{\sidraxParcheAltura}{De un naranjo al gris de la izquierda: el gesto en una barra mueve la altura de todas.}
+
+\newcommand{\sidraxParcheCaos}{De un naranjo al gris de la derecha: una barra controla el caos, y las otras seis quedan para la melodía.}
+
+\newcommand{\sidraxParcheFm}{De un rojo del grupo derecho a un azul del grupo izquierdo: una barra modula la frecuencia de otra al otro lado del instrumento.}
+
+\newcommand{\sidraxParcheGlitch}{De un rojo a un verde de osc3: glitch en la barra del medio.}
+
+\newcommand{\sidraxAudio}{La salida de audio es estéreo, por un conector TRS de 1/8\textquotedbl{} en la parte de atrás.
+
+Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm, igual que el Tetrax. Algunos tienen además baterías internas, que son opcionales.}
+
+% Clicker
+
+\newcommand{\introClicker}{Clicker es un instrumento de Ciat-Lonbarde, del tipo sintetizador, con dos voces.}
+
+\newcommand{\clickerDescripcion}{Está hecho para sonidos muy breves. La idea es de Jan St. Werner, de Mouse on Mars, que quería el sonido del momento en que se activa una cuerda, y no el tono de la cuerda vibrando. Peter Blasser la convirtió en instrumento, y Jan St. Werner lo describe como una orquesta en un microsegundo. El texto original está en los anexos.
+
+Cada voz tiene un generador de envolvente, con ataque y decaimiento, y un ringler, un modulador en anillo inspirado en los circuitos de Rob Hordijk. Además, las dos voces se pueden modular entre sí.}
+
+\newcommand{\clickerBotones}{En el borde delantero hay tres botones. Dos son de disparo manual, uno para cada voz, y el del medio, de color azul, cambia entre los dos modos: el modo click, para ráfagas muy cortas, y el modo música, para sonidos más melódicos. La luz al centro del panel indica el modo: está prendida en el modo música y apagada en el modo click.
+
+Los botones son solo una de las formas de tocarlo: también se puede disparar con cables, desde otro instrumento o desde sí mismo.}
+
+\newcommand{\clickerPerillas}{Hay ocho perillas: tres por cada voz y dos al centro. No tienen nombres en el panel, así que aquí las numero de arriba hacia abajo, sin decir qué hace cada una. Lo mejor es probarlas de a una, disparando siempre la misma voz.}
+
+\newcommand{\clickerConectores}{Hay 13 conectores banana: seis por cada voz y una tierra común. Igual que en el Tetrax y el Sidrax, los colores fríos son entradas y los cálidos son salidas.}
+
+\newcommand{\clickerFuncionAzul}{control por voltaje (CV)}
+
+\newcommand{\clickerFuncionVerde}{disparo (trigger)}
+
+\newcommand{\clickerFuncionRojo}{voltaje de control (CV)}
+
+\newcommand{\colorNegro}{Negro}
+
+\newcommand{\direccionNinguna}{ninguna}
+
+\newcommand{\funcionNegro}{tierra común}
+
+\newcommand{\clickerConectoresDetalle}{Los dos lados son iguales y están en espejo, como muestra la figura \ref{fig:clicker}. Cada voz tiene dos entradas azules, una arriba y otra abajo, y entre ellas tres salidas rojas y una entrada verde. Una de las tres salidas es de un rojo más oscuro.
+
+Las entradas verdes aceptan disparos de otros instrumentos de Ciat-Lonbarde, de cajas de ritmos y de sistemas Eurorack. Para conectar equipos distintos, hay que unir también sus tierras, y para eso está el conector negro.}
+
+\newcommand{\clickerFigura}{Panel del Clicker, desde el punto de vista de quien toca, y abajo los tres botones del borde delantero. Los nombres son míos, no del fabricante, y se cuentan desde 0. Los nombres en fondo oscuro son salidas. El espacio vacío al centro es la luz.}
+
+\newcommand{\clickerParchesIntro}{Todos parten desde una salida roja, salvo el último:}
+
+\newcommand{\clickerParcheDisparo}{De un rojo al verde de la otra voz: una voz dispara a la otra.}
+
+\newcommand{\clickerParcheCiclo}{El anterior, más un cable de vuelta en la otra dirección: con suerte, el Clicker se dispara a sí mismo.}
+
+\newcommand{\clickerParcheCv}{De un rojo a un azul de la otra voz: una voz modula a la otra.}
+
+\newcommand{\clickerParcheGesto}{De un naranjo del Tetrax o del Sidrax a un verde del Clicker, con las tierras unidas: el gesto en una barra dispara un click.}
+
+\newcommand{\clickerAudio}{La salida de audio es estéreo, por un conector TRS de 1/8\textquotedbl{} en la parte de atrás, lejos de quien toca.
+
+La fuente de poder es de 12V, igual que en el Tetrax y el Sidrax, y se conecta al lado de la salida de audio. Al costado derecho tiene además un broche para una batería de 9V.}
+
+% anexos: los textos citados quedan en su idioma original
+
+\newcommand{\tituloAnexos}{Anexos}
+
+\newcommand{\tituloPatchPoint}{Textos de la web de Patch-Point}
+
+\newcommand{\sobre}{Sobre}
+
+\newcommand{\textoOriginal}{Texto original extraído en mayo 2026 de}
+
+% figuras
+
+\newcommand{\imagenTetrax}{imagenes/tetrax-conectores.png}
+
+\newcommand{\imagenSidraxIzquierda}{imagenes/sidrax-conectores-izquierda.png}
+
+\newcommand{\imagenSidraxDerecha}{imagenes/sidrax-conectores-derecha.png}
+
+\newcommand{\imagenClicker}{imagenes/clicker-panel.png}
