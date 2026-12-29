@@ -1,90 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 700" width="488" height="700" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 757" width="518" height="757" font-family="Helvetica, Arial, sans-serif">
 <title>Clicker · Ciat-Lonbarde</title>
-<rect width="488" height="700" fill="#ffffff"/>
-<text x="244" y="42" font-size="18" font-weight="bold" fill="#222222" text-anchor="middle">Clicker · Ciat-Lonbarde</text>
-<rect x="25" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
-<text x="68" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voz0</text>
-<rect x="113" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
-<text x="156" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voz0</text>
-<rect x="201" y="62" width="86" height="359" rx="8" fill="#dfe4e9"/>
-<text x="244" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">centro</text>
-<rect x="289" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
-<text x="332" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voz1</text>
-<rect x="377" y="62" width="86" height="445" rx="8" fill="#dfe4e9"/>
-<text x="420" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">voz1</text>
-<rect x="29" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="68" cy="110" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="68" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="68" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv0</text>
-<rect x="117" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="156" cy="110" r="20" fill="#222222"/><line x1="156" y1="104" x2="156" y2="93" stroke="#ffffff" stroke-width="3"/>
-<text x="156" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla0</text>
-<rect x="205" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="244" cy="110" r="17" fill="#222222" stroke="#222222"/><circle cx="244" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="244" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">tierra</text>
-<rect x="293" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="332" cy="110" r="20" fill="#222222"/><line x1="332" y1="104" x2="332" y2="93" stroke="#ffffff" stroke-width="3"/>
-<text x="332" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla0</text>
-<rect x="381" y="80" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="420" cy="110" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="420" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="420" y="146" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv0</text>
-<rect x="29" y="166" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="68" cy="196" r="17" fill="#d0263a" stroke="#222222"/><circle cx="68" cy="196" r="7" fill="#222222" stroke="#ffffff"/>
-<rect x="34" y="221" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="232" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida0</text>
-<rect x="205" y="166" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="244" cy="196" r="20" fill="#222222"/><line x1="244" y1="190" x2="244" y2="179" stroke="#ffffff" stroke-width="3"/>
-<text x="244" y="232" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla0</text>
-<rect x="381" y="166" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="420" cy="196" r="17" fill="#d0263a" stroke="#222222"/><circle cx="420" cy="196" r="7" fill="#222222" stroke="#ffffff"/>
-<rect x="386" y="221" width="68" height="15" rx="3" fill="#222222"/><text x="420" y="232" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida0</text>
-<rect x="29" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="68" cy="282" r="17" fill="#d0263a" stroke="#222222"/><circle cx="68" cy="282" r="7" fill="#222222" stroke="#ffffff"/>
-<rect x="34" y="307" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="318" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida1</text>
-<rect x="117" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="156" cy="282" r="20" fill="#222222"/><line x1="156" y1="276" x2="156" y2="265" stroke="#ffffff" stroke-width="3"/>
-<text x="156" y="318" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla1</text>
-<rect x="293" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="332" cy="282" r="20" fill="#222222"/><line x1="332" y1="276" x2="332" y2="265" stroke="#ffffff" stroke-width="3"/>
-<text x="332" y="318" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla1</text>
-<rect x="381" y="252" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="420" cy="282" r="17" fill="#d0263a" stroke="#222222"/><circle cx="420" cy="282" r="7" fill="#222222" stroke="#ffffff"/>
-<rect x="386" y="307" width="68" height="15" rx="3" fill="#222222"/><text x="420" y="318" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida1</text>
-<rect x="29" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="68" cy="368" r="17" fill="#2fa565" stroke="#222222"/><circle cx="68" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="68" y="404" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">disparo</text>
-<rect x="117" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="156" cy="368" r="17" fill="#d0263a" stroke="#222222"/><circle cx="156" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
-<rect x="122" y="393" width="68" height="15" rx="3" fill="#222222"/><text x="156" y="404" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida2</text>
-<rect x="205" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="244" cy="368" r="20" fill="#222222"/><line x1="244" y1="362" x2="244" y2="351" stroke="#ffffff" stroke-width="3"/>
-<text x="244" y="404" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla1</text>
-<rect x="293" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="332" cy="368" r="17" fill="#d0263a" stroke="#222222"/><circle cx="332" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
-<rect x="298" y="393" width="68" height="15" rx="3" fill="#222222"/><text x="332" y="404" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida2</text>
-<rect x="381" y="338" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="420" cy="368" r="17" fill="#2fa565" stroke="#222222"/><circle cx="420" cy="368" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="420" y="404" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">disparo</text>
-<rect x="29" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="68" cy="454" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="68" cy="454" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="68" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv1</text>
-<rect x="117" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="156" cy="454" r="20" fill="#222222"/><line x1="156" y1="448" x2="156" y2="437" stroke="#ffffff" stroke-width="3"/>
-<text x="156" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla2</text>
-<rect x="293" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="332" cy="454" r="20" fill="#222222"/><line x1="332" y1="448" x2="332" y2="437" stroke="#ffffff" stroke-width="3"/>
-<text x="332" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">perilla2</text>
-<rect x="381" y="424" width="78" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<circle cx="420" cy="454" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="420" cy="454" r="7" fill="#222222" stroke="#ffffff"/>
-<text x="420" y="490" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv1</text>
-<rect x="117" y="530" width="78" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<rect x="120" y="542" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="156" y="559" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">boton</text>
-<text x="156" y="586" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">voz0</text><text x="156" y="600" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">manual</text>
-<rect x="205" y="530" width="78" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<rect x="208" y="542" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="244" y="559" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">boton</text>
-<text x="244" y="586" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">centro</text><text x="244" y="600" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">modo</text>
-<rect x="293" y="530" width="78" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
-<rect x="296" y="542" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="332" y="559" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">boton</text>
-<text x="332" y="586" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">voz1</text><text x="332" y="600" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">manual</text>
-<text x="244" y="640" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">nombre en fondo oscuro: salida</text>
-<text x="244" y="658" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fuera del dibujo: audio.estereo, alimentacion.bateria,</text>
-<text x="244" y="673" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">alimentacion.fuente</text>
+<rect width="518" height="757" fill="#ffffff"/>
+<text x="259" y="42" font-size="18" font-weight="bold" fill="#222222" text-anchor="middle">Clicker · Ciat-Lonbarde</text>
+<rect x="25" y="62" width="92" height="211" rx="8" fill="#dfe4e9"/>
+<text x="71" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc0</text>
+<rect x="25" y="276" width="92" height="303" rx="8" fill="#dfe4e9"/>
+<text x="71" y="289" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">env0</text>
+<rect x="119" y="62" width="92" height="315" rx="8" fill="#dfe4e9"/>
+<text x="165" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc0</text>
+<rect x="119" y="380" width="92" height="199" rx="8" fill="#dfe4e9"/>
+<text x="165" y="393" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">env0</text>
+<rect x="307" y="276" width="92" height="303" rx="8" fill="#dfe4e9"/>
+<text x="353" y="289" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">env1</text>
+<rect x="401" y="62" width="92" height="211" rx="8" fill="#dfe4e9"/>
+<text x="447" y="75" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc1</text>
+<rect x="401" y="276" width="92" height="303" rx="8" fill="#dfe4e9"/>
+<text x="447" y="289" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">env1</text>
+<rect x="29" y="80" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="71" cy="110" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="71" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="71" y="158" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv</text>
+<rect x="123" y="80" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="165" cy="110" r="20" fill="#222222"/><line x1="165" y1="104" x2="165" y2="93" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="158" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">simetria</text>
+<rect x="217" y="80" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="259" cy="110" r="17" fill="#222222" stroke="#222222"/><circle cx="259" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="259" y="144" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">principal</text><text x="259" y="158" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">tierra</text>
+<rect x="311" y="80" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="353" cy="110" r="20" fill="#222222"/><line x1="353" y1="104" x2="353" y2="93" stroke="#ffffff" stroke-width="3"/>
+<text x="353" y="144" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc1</text><text x="353" y="158" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">simetria</text>
+<rect x="405" y="80" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="447" cy="110" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="447" cy="110" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="447" y="158" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv</text>
+<rect x="29" y="178" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="71" cy="208" r="17" fill="#f47a35" stroke="#222222"/><circle cx="71" cy="208" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="245" width="74" height="15" rx="3" fill="#222222"/><text x="71" y="256" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida</text>
+<rect x="217" y="178" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="259" cy="208" r="20" fill="#222222"/><line x1="259" y1="202" x2="259" y2="191" stroke="#ffffff" stroke-width="3"/>
+<text x="259" y="242" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">env0</text><text x="259" y="256" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">influencia</text>
+<rect x="405" y="178" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="447" cy="208" r="17" fill="#f47a35" stroke="#222222"/><circle cx="447" cy="208" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="410" y="245" width="74" height="15" rx="3" fill="#222222"/><text x="447" y="256" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida</text>
+<rect x="29" y="294" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="71" cy="324" r="17" fill="#f47a35" stroke="#222222"/><circle cx="71" cy="324" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="349" width="74" height="15" rx="3" fill="#222222"/><text x="71" y="360" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida</text>
+<rect x="123" y="294" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="165" cy="324" r="20" fill="#222222"/><line x1="165" y1="318" x2="165" y2="307" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="360" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">influencia</text>
+<rect x="311" y="294" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="353" cy="324" r="20" fill="#222222"/><line x1="353" y1="318" x2="353" y2="307" stroke="#ffffff" stroke-width="3"/>
+<text x="353" y="360" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">influencia</text>
+<rect x="405" y="294" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="447" cy="324" r="17" fill="#f47a35" stroke="#222222"/><circle cx="447" cy="324" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="410" y="349" width="74" height="15" rx="3" fill="#222222"/><text x="447" y="360" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">salida</text>
+<rect x="29" y="398" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="71" cy="428" r="17" fill="#2fa565" stroke="#222222"/><circle cx="71" cy="428" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="71" y="476" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">disparo</text>
+<rect x="123" y="398" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="165" cy="428" r="17" fill="#d0263a" stroke="#222222"/><circle cx="165" cy="428" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="128" y="465" width="74" height="15" rx="3" fill="#222222"/><text x="165" y="476" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">fin_subida</text>
+<rect x="217" y="398" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="259" cy="428" r="20" fill="#222222"/><line x1="259" y1="422" x2="259" y2="411" stroke="#ffffff" stroke-width="3"/>
+<text x="259" y="462" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc1</text><text x="259" y="476" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">influencia</text>
+<rect x="311" y="398" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="353" cy="428" r="17" fill="#d0263a" stroke="#222222"/><circle cx="353" cy="428" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="316" y="465" width="74" height="15" rx="3" fill="#222222"/><text x="353" y="476" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">fin_subida</text>
+<rect x="405" y="398" width="84" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="447" cy="428" r="17" fill="#2fa565" stroke="#222222"/><circle cx="447" cy="428" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="447" y="476" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">disparo</text>
+<rect x="29" y="496" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="71" cy="526" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="71" cy="526" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="71" y="562" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv</text>
+<rect x="123" y="496" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="165" cy="526" r="20" fill="#222222"/><line x1="165" y1="520" x2="165" y2="509" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="562" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">simetria</text>
+<rect x="311" y="496" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="353" cy="526" r="20" fill="#222222"/><line x1="353" y1="520" x2="353" y2="509" stroke="#ffffff" stroke-width="3"/>
+<text x="353" y="562" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">simetria</text>
+<rect x="405" y="496" width="84" height="80" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="447" cy="526" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="447" cy="526" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="447" y="562" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv</text>
+<rect x="123" y="602" width="84" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="129" y="614" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="165" y="631" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">boton</text>
+<text x="165" y="658" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">env0</text><text x="165" y="672" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">manual</text>
+<rect x="217" y="602" width="84" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="223" y="614" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="259" y="631" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">boton</text>
+<text x="259" y="658" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">principal</text><text x="259" y="672" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">modo</text>
+<rect x="311" y="602" width="84" height="84" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="317" y="614" width="72" height="28" rx="4" fill="#eeeeee" stroke="#222222"/><text x="353" y="631" font-size="9" font-weight="normal" fill="#222222" text-anchor="middle">boton</text>
+<text x="353" y="658" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">env1</text><text x="353" y="672" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">manual</text>
+<text x="259" y="712" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">nombre en fondo oscuro: salida</text>
+<text x="259" y="730" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fuera del dibujo: audio.estereo, alimentacion.bateria, alimentacion.fuente</text>
 </svg>

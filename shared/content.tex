@@ -126,6 +126,26 @@
 \label{fig:sidrax-derecha}
 \end{figure}
 
+\section{\tituloGlitch}
+
+\sidraxGlitch
+
+\begin{center}
+\begin{tabular}{llll}
+\textbf{\tablaOscilador} & \textbf{glitch0} & \textbf{glitch1} & \textbf{\tablaAmbos} \\
+\hline
+osc0 & osc1, osc2 & osc3, osc6 & osc4, osc5 \\
+osc1 & osc2, osc3 & osc0, osc4 & osc5, osc6 \\
+osc2 & osc3, osc4 & osc1, osc5 & osc0, osc6 \\
+osc3 & osc4, osc5 & osc2, osc6 & osc0, osc1 \\
+osc4 & osc5, osc6 & osc0, osc3 & osc1, osc2 \\
+osc5 & osc0, osc6 & osc1, osc4 & osc2, osc3 \\
+osc6 & osc0, osc1 & osc2, osc5 & osc3, osc4 \\
+\end{tabular}
+\end{center}
+
+\sidraxGlitchDetalle
+
 \section{\tituloParches}
 
 \sidraxParchesIntro
@@ -135,6 +155,8 @@
 	\item \sidraxParcheCaos
 	\item \sidraxParcheFm
 	\item \sidraxParcheGlitch
+	\item \sidraxParcheVecino
+	\item \sidraxParcheRoto
 \end{itemize}
 
 \section{\tituloAudio}
@@ -176,7 +198,8 @@
 \hline
 \colorAzul & \direccionEntrada & 4 & \clickerFuncionAzul \\
 \colorVerde & \direccionEntrada & 2 & \clickerFuncionVerde \\
-\colorRojo & \direccionSalida & 6 & \clickerFuncionRojo \\
+\colorNaranjo & \direccionSalida & 4 & \clickerFuncionNaranjo \\
+\colorRojo & \direccionSalida & 2 & \clickerFuncionRojo \\
 \colorNegro & \direccionNinguna & 1 & \funcionNegro \\
 \end{tabular}
 \end{center}
@@ -195,9 +218,9 @@
 \clickerParchesIntro
 
 \begin{itemize}
-	\item \clickerParcheDisparo
 	\item \clickerParcheCiclo
-	\item \clickerParcheCv
+	\item \clickerParcheCaja
+	\item \clickerParcheEnvolvente
 	\item \clickerParcheGesto
 \end{itemize}
 

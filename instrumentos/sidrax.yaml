@@ -11,10 +11,13 @@
 #
 # Los pares que no se distinguen a simple vista van numerados, por ejemplo
 # gesto0 y gesto1. El número solo indica posición, no función: cuál hace
-# qué puede cambiar de un Sidrax a otro.
+# qué depende de la polaridad de cada piezo, y puede cambiar incluso entre
+# barras del mismo Sidrax.
 #
-# Por revisar con el instrumento en la mano:
-#   - rangos de voltaje de los conectores banana
+# Voltajes y funcionamiento de los verdes según la guía no oficial de Josh
+# Singer, "Ciat Lonbarde Sidrax Guide", revisión 1.0:
+#   https://linktr.ee/ieat31415
+# La guía cuenta las barras desde 1, aquí se cuentan desde 0.
 instrumento: Sidrax
 fabricante: Ciat-Lonbarde
 notas: >-
@@ -37,12 +40,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   osc1:
     tipo: oscilador
@@ -50,12 +53,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   osc2:
     tipo: oscilador
@@ -63,12 +66,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   osc3:
     tipo: oscilador
@@ -76,12 +79,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   osc4:
     tipo: oscilador
@@ -89,12 +92,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   osc5:
     tipo: oscilador
@@ -102,12 +105,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   osc6:
     tipo: oscilador
@@ -115,12 +118,12 @@ secciones:
       barra: {tipo: barra, gesto: presion}
       afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
     conectores:
-      gesto0: {clase: banana, color: naranjo, direccion: salida}
-      gesto1: {clase: banana, color: naranjo, direccion: salida}
-      triangulo: {clase: banana, color: rojo, direccion: salida}
-      glitch0: {clase: banana, color: verde, direccion: entrada}
-      glitch1: {clase: banana, color: verde, direccion: entrada}
-      fm: {clase: banana, color: azul, direccion: entrada}
+      gesto0: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      gesto1: {clase: banana, color: naranjo, direccion: salida, notas: "entre 0.75 y 7.5 V"}
+      triangulo: {clase: banana, color: rojo, direccion: salida, notas: "2.4 V pico a pico, centrada en 3.5 V, siempre suena"}
+      glitch0: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con más de 1 V"}
+      glitch1: {clase: banana, color: verde, direccion: entrada, notas: "se enciende con menos de 3 V"}
+      fm: {clase: banana, color: azul, direccion: entrada, notas: "mejor con señales centradas en 4.5 V"}
 
   # Afecta a los siete osciladores a la vez.
   # Cada conector gris es una entrada en paralelo con su perilla.

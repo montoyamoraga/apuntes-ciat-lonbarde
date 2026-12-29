@@ -14,11 +14,9 @@
 
 \newcommand{\introPresentacion}{This document presents the instruments of the Ciat-Lonbarde series.
 
-The first time that 
+The first time I saw them live was at the Control store in Brooklyn, New York. At that time I was focusing on a mix of playing string instruments with pedals, and through that, I started moving towards playing with synthesizers.
 
-The first time I saw them live was at the Control store in Brooklyn, New York. At that time I was focusing on a mix of playing string instruments with pedals, and through that, 
-
-Then I went to graduate school at MIT Media Lab, where I met Will Freudenheim, 
+Then I went to graduate school at MIT Media Lab, where I met Will Freudenheim. Will lent me a Shbobo Shnth, programmable and digital, and that sparked a fascination with the instruments designed and built by Peter Blasser.
 
 Since 2021 I have been back in Chile, and I have been replacing almost all of my live instrumentation with Ciat-Lonbarde instruments. In that process I have researched them a lot, and these notes are my way of documenting and sharing this process.}
 
@@ -118,13 +116,15 @@ The two share almost everything, so this chapter focuses on what changes.}
 
 \newcommand{\sidraxBarras}{They work as on the Tetrax. Each bar sounds in one stereo channel when pressed and in the other when released, and has a slider for the fine tuning of its oscillator.
 
-With seven oscillators that are tuned separately, the Sidrax lets you build your own scale, with one note per bar. The seven bars come in groups of two, three and two, and the jacks occupy the two spaces left between the groups.}
+With seven oscillators that are tuned separately, the Sidrax lets you build your own scale, with one note per bar. The slider has a huge range: all the way down, and with the pitch knob at its minimum, the oscillator is so slow that it is no longer heard as a note.
+
+Under each bar there is a piezo, a sensor that responds to how much the wood bends. That is why it can not only be pressed: it can also be struck with the fingers or with soft mallets, rubbed, scraped and even blown on. The seven bars come in groups of two, three and two, and the jacks occupy the two spaces left between the groups.}
 
 \newcommand{\sidraxPerillas}{There are only two, and they affect all seven oscillators at once: pitch on the left and chaos on the right.
 
-This is the big difference from the Tetrax, which has two of each to adjust the rise and the fall of the wave separately. On the Sidrax there is a single pitch knob.
+This is the big difference from the Tetrax, which has two of each to adjust the rise and the fall of the wave separately. On the Sidrax there is a single pitch knob, which transposes all the bars together, like a capo on a guitar.
 
-The chaos knob gradually increases the modulation between the oscillators, and takes the sound from pure triangles to noise.}
+The chaos knob gradually increases the modulation between the oscillators, and takes the sound from pure triangles to noise. With the chaos at maximum and no cables, the Sidrax sounds like white noise, and works as a snare drum.}
 
 \newcommand{\sidraxConectores}{There are 44 banana jacks: six for each oscillator and two principal ones. The colors mean the same as on the Tetrax.}
 
@@ -134,13 +134,15 @@ Each column corresponds to an oscillator, and they all repeat the same order of 
 
 The middle oscillator, osc3, is special, because it is split between the two groups. Its three inputs are the last column of the left group, and its three outputs are the first column of the right group.
 
-As on the Tetrax, the two orange jacks of each oscillator are called gesture0 and gesture1, without saying which one responds to pressing and which to releasing, because it can change from one instrument to another.}
+As on the Tetrax, the two orange jacks of each oscillator are called gesture0 and gesture1, without saying which one responds to pressing and which to releasing, because it depends on the polarity of each piezo. It can change from one instrument to another, and even between the bars of the same instrument. Both move between 0.75V and 7.5V.
+
+The red jack outputs the oscillator all the time, even if nobody touches the bar. This way the Sidrax can also be a source of seven oscillators for other instruments. The blue jack works best with signals centered on 4.5V, and connected to ground it takes the oscillator to its highest pitch.}
 
 \newcommand{\sidraxFiguraIzquierda}{Left group of jacks of the Sidrax, with the pitch knob. Names on a dark background are outputs. Only the inputs of osc3 are here.}
 
 \newcommand{\sidraxFiguraDerecha}{Right group of jacks of the Sidrax, with the chaos knob. Only the outputs of osc3 are here.}
 
-\newcommand{\sidraxParchesIntro}{The Tetrax patches also work here. These take advantage of having more bars:}
+\newcommand{\sidraxParchesIntro}{The Tetrax patches also work here. The first ones take advantage of having more bars, and the last two come from the guide by Josh Singer:}
 
 \newcommand{\sidraxParcheAltura}{From an orange to the grey on the left: the gesture on one bar moves the pitch of all of them.}
 
@@ -150,9 +152,27 @@ As on the Tetrax, the two orange jacks of each oscillator are called gesture0 an
 
 \newcommand{\sidraxParcheGlitch}{From a red to a green of osc3: glitch on the middle bar.}
 
+\newcommand{\sidraxParcheVecino}{From an orange to a green on the same bar: one part of the gesture sounds in tune and the other with glitch.}
+
+\newcommand{\sidraxParcheRoto}{Joining the two greens of each bar: all the oscillators are left with both glitches on, and the Sidrax sounds broken, with hums, pops and silences.}
+
 \newcommand{\sidraxAudio}{The audio output is stereo, through a 1/8\textquotedbl{} TRS jack on the back.
 
 It runs on a 9V battery, or on a 12V power supply with positive center and a 5.5/2.1 mm connector, the same as the Tetrax. Some also have internal batteries, which are optional.}
+
+\newcommand{\tituloGlitch}{Glitch}
+
+\newcommand{\sidraxGlitch}{An oscillator rises to one limit and falls to another. The green jacks are switches that replace those two fixed limits with the waves of two other oscillators. While a green jack is on, the pitch and the timbre of that bar also depend on the sliders of those other two.
+
+Each bar has two green jacks, and each one chooses a different pair. With both on, a third pair is used:}
+
+\newcommand{\tablaOscilador}{Oscillator}
+
+\newcommand{\tablaAmbos}{both}
+
+\newcommand{\sidraxGlitchDetalle}{The green jack glitch0 turns on above 1V, and glitch1 below 3V. That is why the orange jacks can turn them on and off with the gesture, and they also turn on by touching with a finger the tip of a cable connected to them.
+
+This explanation and the voltages in this chapter come from the unofficial guide by Josh Singer, available at \url{https://linktr.ee/ieat31415}.}
 
 % Clicker
 
@@ -160,21 +180,27 @@ It runs on a 9V battery, or on a 12V power supply with positive center and a 5.5
 
 \newcommand{\clickerDescripcion}{It is made for very brief sounds. The idea comes from Jan St. Werner, of Mouse on Mars, who wanted the sound of the moment when a string is activated, and not the tone of the vibrating string. Peter Blasser turned it into an instrument, and Jan St. Werner describes it as an orchestra in a microsecond. The original text is in the appendices.
 
-Each voice has an envelope generator, with attack and decay, and a ringler, a ring modulator inspired by the circuits of Rob Hordijk. The two voices can also modulate each other.}
+Each voice has an oscillator and an envelope, and sounds in its own stereo channel: the left voice in the left one and the right voice in the right one. Two ringlers, ring modulators inspired by the circuits of Rob Hordijk, combine one voice with the other.}
 
-\newcommand{\clickerBotones}{On the front edge there are three buttons. Two are for manual triggering, one for each voice, and the middle one, which is blue, switches between the two modes: click mode, for very short bursts, and music mode, for more melodic sounds. The light at the center of the panel indicates the mode: it is on in music mode and off in click mode.
+\newcommand{\clickerBotones}{On the front edge there are three buttons. Two are for manual triggering, one for each voice, and the middle one, which is blue, switches between the two modes: click mode, for very short bursts, and music mode, for more melodic sounds. Everything works the same in both, but in music mode the oscillators and the envelopes are much slower: an envelope can last up to 35 seconds, and in click mode, up to 1.5 seconds. The light at the center of the panel indicates the mode: it is on in music mode and off in click mode.
 
 The buttons are only one of the ways to play it: it can also be triggered with cables, from another instrument or from itself.}
 
-\newcommand{\clickerPerillas}{There are eight knobs: three for each voice and two at the center. They have no names on the panel, so here I number them from top to bottom, without saying what each one does. The best thing is to try them one at a time, always triggering the same voice.}
+\newcommand{\clickerPerillas}{There are eight knobs, four for each voice, and they are of two types: symmetry and influence. The four in the corners are symmetry, and the four in the middle, in the shape of a diamond, are influence. They all have their neutral point at the center of their range, and are very sensitive.
+
+Symmetry divides a wave between its rise and its fall, and at the same time changes how long it lasts. At the center, the two parts are equal and the wave is at its fastest. To the left the rise gets longer, and to the right the fall gets longer. At the top is the symmetry of each oscillator, which changes its pitch and its timbre: the highest sound is at the center. At the bottom is the symmetry of each envelope, which changes the duration and the shape of the sound: the shortest clicks are at the center.
+
+Influence controls the cross modulation, meaning how much the oscillators change according to what happens in the two voices. The top and right knobs of the diamond are the influence of the envelopes, and they bend the pitch of the oscillator of the left voice and of the right voice, respectively, while the sound lasts. The left and bottom knobs are the influence of the oscillators, and they bring the oscillator of the left voice and of the right voice, respectively, closer to the sound of the other one.}
 
 \newcommand{\clickerConectores}{There are 13 banana jacks: six for each voice and a common ground. As on the Tetrax and the Sidrax, cool colors are inputs and warm colors are outputs.}
 
-\newcommand{\clickerFuncionAzul}{voltage control (CV)}
+\newcommand{\clickerFuncionAzul}{symmetry modulation}
 
 \newcommand{\clickerFuncionVerde}{trigger}
 
-\newcommand{\clickerFuncionRojo}{control voltage (CV)}
+\newcommand{\clickerFuncionRojo}{end of the envelope rise}
+
+\newcommand{\clickerFuncionNaranjo}{oscillator or envelope}
 
 \newcommand{\colorNegro}{Black}
 
@@ -182,25 +208,27 @@ The buttons are only one of the ways to play it: it can also be triggered with c
 
 \newcommand{\funcionNegro}{common ground}
 
-\newcommand{\clickerConectoresDetalle}{The two sides are the same and mirror each other, as shown in figure \ref{fig:clicker}. Each voice has two blue inputs, one at the top and one at the bottom, and between them three red outputs and a green input. One of the three outputs is a darker red.
+\newcommand{\clickerConectoresDetalle}{The two sides are the same and mirror each other, as shown in figure \ref{fig:clicker}. The top blue and orange jacks belong to the oscillator, and the rest belong to the envelope. Each blue jack does the same as turning the nearest symmetry knob. Its neutral point is 4.5V: a higher voltage is equivalent to turning it to the right, and a lower one, to the left.
 
-The green inputs accept triggers from other Ciat-Lonbarde instruments, from drum machines and from Eurorack systems. To connect different pieces of equipment, their grounds must also be joined, and that is what the black jack is for.}
+The colors do not mean the same as on the Tetrax and the Sidrax: here the oscillator output is orange, and the red jack signals when the envelope finishes rising. At rest the red jack outputs 7.5V, it drops almost to zero when the voice is triggered, and it returns to 7.5V at the end of the rise. The orange jack of the envelope goes from 0V to about 5V, and the one of the oscillator moves 4.5V around 5.75V.
 
-\newcommand{\clickerFigura}{Panel of the Clicker, from the performer's point of view, with the three buttons of the front edge below. The names are mine, not the manufacturer's, and are counted from 0. Names on a dark background are outputs. The empty space at the center is the light.}
+The green inputs are activated at about 3V, and accept triggers from other Ciat-Lonbarde instruments, from drum machines and from Eurorack systems. They only trigger again during the fall of the envelope, not during the rise. To connect different pieces of equipment, their grounds must also be joined, and that is what the black jack is for.}
 
-\newcommand{\clickerParchesIntro}{They all start from a red output, except the last one:}
+\newcommand{\clickerFigura}{Panel of the Clicker, from the performer's point of view, with the three buttons of the front edge below. The names are mine, not the manufacturer's, and are counted from 0. Names on a dark background are outputs. The name env stands for envelope. The empty space between the middle knobs is the light.}
 
-\newcommand{\clickerParcheDisparo}{From a red to the green of the other voice: one voice triggers the other.}
+\newcommand{\clickerParchesIntro}{The first three come from the unofficial guide by Josh Singer, available at \url{https://linktr.ee/ieat31415}, which is also the source for the functions and voltages in this chapter:}
 
-\newcommand{\clickerParcheCiclo}{The previous one, plus a cable back in the other direction: with luck, the Clicker triggers itself.}
+\newcommand{\clickerParcheCiclo}{From the red of each voice to the green of the other: the Clicker triggers itself endlessly. It works as long as the two envelope symmetries are not both to the right of the center.}
 
-\newcommand{\clickerParcheCv}{From a red to a blue of the other voice: one voice modulates the other.}
+\newcommand{\clickerParcheCaja}{From the top orange of each voice to the top blue of the other, in click mode: when triggered, it makes noise similar to a snare drum.}
+
+\newcommand{\clickerParcheEnvolvente}{From the lower orange of one voice to the lower blue of the other: the envelope of one changes the duration of the other.}
 
 \newcommand{\clickerParcheGesto}{From an orange on the Tetrax or the Sidrax to a green on the Clicker, with the grounds joined: the gesture on a bar triggers a click.}
 
 \newcommand{\clickerAudio}{The audio output is stereo, through a 1/8\textquotedbl{} TRS jack on the back, away from the performer.
 
-The power supply is 12V, the same as on the Tetrax and the Sidrax, and connects next to the audio output. On the right side it also has a snap for a 9V battery.}
+The power supply is 12V with positive center and a 5.5/2.1 mm connector, the same as on the Tetrax and the Sidrax, and connects next to the audio output. On the right side it also has a snap for a 9V battery.}
 
 % appendices: quoted texts stay in their original language
 

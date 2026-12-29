@@ -7,64 +7,71 @@
 #   https://signalsounds.eu/ciat-lonbarde-clicker-dual-voice-desktop-synthesiser/
 #   https://www.bonedo.de/artikel/ciat-lonbarde-clicker-synthesizer-entstanden-mit-jan-st-werner/
 #
+# Funciones, voltajes y colores según la guía no oficial de Josh Singer,
+# "Ciat Lonbarde Clicker, Impulse Buyer's Guide", revisión 1.0:
+#   https://linktr.ee/ieat31415
+#
 # Los nombres de secciones, conectores y controles son nuestros.
-#
-# Las perillas, las salidas y las entradas cv van numeradas de arriba hacia
-# abajo. El número solo indica posición: las fuentes no dicen qué hace cada una.
-#
-# Por revisar con el instrumento en la mano:
-#   - qué hace cada perilla, y si las dos del centro son la modulación cruzada
-#   - qué entrega cada salida, y por qué una es de un rojo más oscuro
-#   - polaridad y medida del conector de la fuente de poder
-#   - rangos de voltaje de los conectores banana
 instrumento: Clicker
 fabricante: Ciat-Lonbarde
 notas: >-
   Sintetizador de dos voces para sonidos muy breves, creado por Peter Blasser
   a partir de una idea de Jan St. Werner. Los dos lados son iguales, en espejo.
-  Los conectores azules y verdes son entradas, los rojos son salidas y el negro
-  es la tierra común. Son 13 conectores banana: 6 por voz y la tierra. Al centro
+  Cada voz tiene un oscilador y una envolvente. Los conectores azules y verdes
+  son entradas, los naranjos y rojos son salidas y el negro es la tierra común. Son 13 conectores banana: 6 por voz y la tierra. Al centro
   del panel hay una luz que indica el modo: prendida en modo música, apagada
   en modo click.
 
 secciones:
-  voz0:
-    tipo: voz
-    notas: Lado izquierdo. Tiene además un generador de envolvente AD y un ringler, sin conectores propios identificados.
+  osc0:
+    tipo: oscilador
+    notas: Voz izquierda. Números 11, 13, 15 y 21 en la guía.
     controles:
-      perilla0: {tipo: perilla}
-      perilla1: {tipo: perilla}
-      perilla2: {tipo: perilla}
-      manual: {tipo: boton, gesto: presion, notas: "disparo manual, en el borde delantero"}
+      simetria: {tipo: perilla, notas: "forma y altura; al centro es la más aguda"}
+      influencia: {tipo: perilla, notas: "cuánto lo modula el producto de los dos osciladores"}
     conectores:
-      cv0: {clase: banana, color: azul, direccion: entrada}
-      cv1: {clase: banana, color: azul, direccion: entrada}
-      disparo: {clase: banana, color: verde, direccion: entrada}
-      salida0: {clase: banana, color: rojo, direccion: salida}
-      salida1: {clase: banana, color: rojo, direccion: salida}
-      salida2: {clase: banana, color: rojo, direccion: salida, notas: rojo más oscuro que los otros dos}
+      cv: {clase: banana, color: azul, direccion: entrada, notas: "como girar simetria; 4.5 V es neutro"}
+      salida: {clase: banana, color: naranjo, direccion: salida, notas: "4.5 V pico a pico, centrada en 5.75 V"}
 
-  voz1:
-    tipo: voz
-    notas: Lado derecho. Tiene además un generador de envolvente AD y un ringler, sin conectores propios identificados.
+  env0:
+    tipo: envolvente
+    notas: Voz izquierda, canal izquierdo del estéreo. Números 1, 2, 5, 7, 9, 19 y B1 en la guía, que la llama swoop.
     controles:
-      perilla0: {tipo: perilla}
-      perilla1: {tipo: perilla}
-      perilla2: {tipo: perilla}
-      manual: {tipo: boton, gesto: presion, notas: "disparo manual, en el borde delantero"}
+      simetria: {tipo: perilla, notas: "reparte subida y bajada; al centro es la más corta"}
+      influencia: {tipo: perilla, notas: "cuánto modula el producto de las dos envolventes al oscilador de esta voz"}
+      manual: {tipo: boton, gesto: presion, notas: "disparo manual, botón beige en el borde delantero"}
     conectores:
-      cv0: {clase: banana, color: azul, direccion: entrada}
-      cv1: {clase: banana, color: azul, direccion: entrada}
-      disparo: {clase: banana, color: verde, direccion: entrada}
-      salida0: {clase: banana, color: rojo, direccion: salida}
-      salida1: {clase: banana, color: rojo, direccion: salida}
-      salida2: {clase: banana, color: rojo, direccion: salida, notas: rojo más oscuro que los otros dos}
+      cv: {clase: banana, color: azul, direccion: entrada, notas: "como girar simetria; 4.5 V es neutro"}
+      disparo: {clase: banana, color: verde, direccion: entrada, notas: "se activa cerca de 3 V"}
+      salida: {clase: banana, color: naranjo, direccion: salida, notas: "de 0 a cerca de 5 V"}
+      fin_subida: {clase: banana, color: rojo, direccion: salida, notas: "7.5 V en reposo, cerca de 0 V mientras la envolvente sube"}
 
-  centro:
-    tipo: controles compartidos
+  osc1:
+    tipo: oscilador
+    notas: Voz derecha. Números 12, 14, 16 y 22 en la guía.
     controles:
-      perilla0: {tipo: perilla}
-      perilla1: {tipo: perilla}
+      simetria: {tipo: perilla, notas: "forma y altura; al centro es la más aguda"}
+      influencia: {tipo: perilla, notas: "cuánto lo modula el producto de los dos osciladores"}
+    conectores:
+      cv: {clase: banana, color: azul, direccion: entrada, notas: "como girar simetria; 4.5 V es neutro"}
+      salida: {clase: banana, color: naranjo, direccion: salida, notas: "4.5 V pico a pico, centrada en 5.75 V"}
+
+  env1:
+    tipo: envolvente
+    notas: Voz derecha, canal derecho del estéreo. Números 3, 4, 6, 8, 10, 20 y B2 en la guía, que la llama swoop.
+    controles:
+      simetria: {tipo: perilla, notas: "reparte subida y bajada; al centro es la más corta"}
+      influencia: {tipo: perilla, notas: "cuánto modula el producto de las dos envolventes al oscilador de esta voz"}
+      manual: {tipo: boton, gesto: presion, notas: "disparo manual, botón beige en el borde delantero"}
+    conectores:
+      cv: {clase: banana, color: azul, direccion: entrada, notas: "como girar simetria; 4.5 V es neutro"}
+      disparo: {clase: banana, color: verde, direccion: entrada, notas: "se activa cerca de 3 V"}
+      salida: {clase: banana, color: naranjo, direccion: salida, notas: "de 0 a cerca de 5 V"}
+      fin_subida: {clase: banana, color: rojo, direccion: salida, notas: "7.5 V en reposo, cerca de 0 V mientras la envolvente sube"}
+
+  principal:
+    tipo: control principal
+    controles:
       modo: {tipo: boton, gesto: presion, notas: "botón azul, cambia entre los modos click y música, y prende o apaga la luz; en el borde delantero"}
     conectores:
       tierra: {clase: banana, color: negro, direccion: ninguna, notas: tierra común}
@@ -78,15 +85,15 @@ secciones:
     tipo: alimentación
     conectores:
       bateria: {clase: broche de batería de 9 V, direccion: entrada, notas: en el costado derecho}
-      fuente: {clase: conector DC, direccion: entrada, notas: "12 V, en la parte de atrás, lejos de quien toca"}
+      fuente: {clase: "conector DC 5.5/2.1 mm", direccion: entrada, notas: "12 V, centro positivo, en la parte de atrás, lejos de quien toca"}
 
 interfaz:
   # Vista de quien toca, con la fuente de poder atrás y los botones adelante. El espacio vacío al centro es la luz.
   - matriz:
-      - [voz0.cv0, voz0.perilla0, centro.tierra, voz1.perilla0, voz1.cv0]
-      - [voz0.salida0, null, centro.perilla0, null, voz1.salida0]
-      - [voz0.salida1, voz0.perilla1, null, voz1.perilla1, voz1.salida1]
-      - [voz0.disparo, voz0.salida2, centro.perilla1, voz1.salida2, voz1.disparo]
-      - [voz0.cv1, voz0.perilla2, null, voz1.perilla2, voz1.cv1]
+      - [osc0.cv, osc0.simetria, principal.tierra, osc1.simetria, osc1.cv]
+      - [osc0.salida, null, env0.influencia, null, osc1.salida]
+      - [env0.salida, osc0.influencia, null, env1.influencia, env1.salida]
+      - [env0.disparo, env0.fin_subida, osc1.influencia, env1.fin_subida, env1.disparo]
+      - [env0.cv, env0.simetria, null, env1.simetria, env1.cv]
   # Los tres botones están en el borde delantero.
-  - fila: [voz0.manual, centro.modo, voz1.manual]
+  - fila: [env0.manual, principal.modo, env1.manual]

@@ -25,20 +25,21 @@ PALABRAS = {
     "bateria": "battery",
     "boton": "button",
     "caos": "chaos",
-    "centro": "center",
     "disparo": "trigger",
     "encendido": "switch",
     "estereo": "stereo",
+    "fin": "end",
     "fuente": "supply",
     "gesto": "gesture",
+    "influencia": "influence",
     "modo": "mode",
-    "perilla": "knob",
     "salida": "output",
+    "simetria": "symmetry",
+    "subida": "rise",
     "tierra": "ground",
     "triangulo": "triangle",
-    "voz": "voice",
 }
-IGUALES = {"audio", "cv", "fm", "glitch", "manual", "osc", "principal"}
+IGUALES = {"audio", "cv", "env", "fm", "glitch", "manual", "osc", "principal"}
 
 
 def traducir(texto):

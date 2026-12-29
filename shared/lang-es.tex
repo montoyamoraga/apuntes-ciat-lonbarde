@@ -14,13 +14,11 @@
 
 \newcommand{\introPresentacion}{En este documento se presentan los instrumentos de la serie Ciat-Lonbarde.
 
-La primera vez que 
+La primera vez que los vi en vivo fue en la tienda Control en Brooklyn, New York. En esa época estaba concentrándome en una mezcla de tocar instrumentos de cuerda con pedales, y a través de eso, me empecé a mudar a tocar con sintetizadores.
 
-La primera vez que los vi en vivo fue en la tienda Control en Brooklyn, New York. En esa época estaba concentrándome en una mezcla de tocar instrumentos de cuerda con pedales, y a través de eso, 
+Luego entré a estudiar un postgrado a MIT Media Lab, donde conocí a Will Freudenheim. Will me prestó un Shbobo Shnth, programable y digital, y eso marcó una fascinación por los instrumentos diseñados y fabricados por Peter Blasser.
 
-Luego entré a estudiar un postgrado a MIT Media Lab, donde conocí a Will Freudenheim, 
-
-Desde 2021 estoy de vuelta en Chile, y he reemplazando casi toda mi instrumentación en vivo por los instrumentos de Ciat-Lonbarde, y en ese proceso, he investigado mucho sobre ellos, y estos apuntes es mi forma de documentar y compartir este proceso.}
+Desde 2021 estoy de vuelta en Chile, y he ido reemplazando casi toda mi instrumentación en vivo por los instrumentos de Ciat-Lonbarde, y en ese proceso, he investigado mucho sobre ellos, y estos apuntes son mi forma de documentar y compartir este proceso.}
 
 % títulos que se repiten entre instrumentos
 
@@ -118,13 +116,15 @@ Los dos comparten casi todo, así que este capítulo se concentra en lo que camb
 
 \newcommand{\sidraxBarras}{Funcionan como en el Tetrax. Cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla, y tiene un deslizador para la afinación fina de su oscilador.
 
-Con siete osciladores que se afinan por separado, el Sidrax permite armar una escala propia, con una nota por barra. Las siete barras van en grupos de dos, tres y dos, y los conectores ocupan los dos espacios que quedan entre los grupos.}
+Con siete osciladores que se afinan por separado, el Sidrax permite armar una escala propia, con una nota por barra. El deslizador tiene un rango enorme: abajo del todo, y con la perilla de altura al mínimo, el oscilador es tan lento que ya no se escucha como nota.
+
+Debajo de cada barra hay un piezo, un sensor que responde a cuánto se dobla la madera. Por eso no solo se puede presionar: también se puede golpear con los dedos o con baquetas blandas, frotar, raspar y hasta soplar. Las siete barras van en grupos de dos, tres y dos, y los conectores ocupan los dos espacios que quedan entre los grupos.}
 
 \newcommand{\sidraxPerillas}{Son solo dos, y afectan a los siete osciladores a la vez: altura a la izquierda y caos a la derecha.
 
-Aquí está la gran diferencia con el Tetrax, que tiene dos de cada una para ajustar por separado la subida y la bajada de la onda. En el Sidrax hay una sola perilla de altura.
+Aquí está la gran diferencia con el Tetrax, que tiene dos de cada una para ajustar por separado la subida y la bajada de la onda. En el Sidrax hay una sola perilla de altura, que transporta todas las barras juntas, como un cejillo en una guitarra.
 
-La perilla de caos aumenta de a poco la modulación entre los osciladores, y lleva el sonido desde triángulos puros hasta el ruido.}
+La perilla de caos aumenta de a poco la modulación entre los osciladores, y lleva el sonido desde triángulos puros hasta el ruido. Con el caos al máximo y sin cables, el Sidrax suena como ruido blanco, y sirve de caja de batería.}
 
 \newcommand{\sidraxConectores}{Hay 44 conectores banana: seis por cada oscilador y dos principales. Los colores significan lo mismo que en el Tetrax.}
 
@@ -134,13 +134,15 @@ Cada columna corresponde a un oscilador, y todas repiten el mismo orden de color
 
 El oscilador del medio, osc3, es especial, porque está repartido entre los dos grupos. Sus tres entradas son la última columna del grupo izquierdo, y sus tres salidas son la primera columna del grupo derecho.
 
-Igual que en el Tetrax, los dos naranjos de cada oscilador se llaman gesto0 y gesto1, sin decir cuál responde al presionar y cuál al soltar, porque puede cambiar de un instrumento a otro.}
+Igual que en el Tetrax, los dos naranjos de cada oscilador se llaman gesto0 y gesto1, sin decir cuál responde al presionar y cuál al soltar, porque depende de la polaridad de cada piezo. Puede cambiar de un instrumento a otro, e incluso entre las barras de un mismo instrumento. Los dos se mueven entre 0.75V y 7.5V.
+
+El rojo entrega el oscilador todo el tiempo, aunque nadie toque la barra. Así el Sidrax puede ser también una fuente de siete osciladores para otros instrumentos. El azul funciona mejor con señales centradas en 4.5V, y conectado a tierra lleva al oscilador a su altura máxima.}
 
 \newcommand{\sidraxFiguraIzquierda}{Grupo izquierdo de conectores del Sidrax, con la perilla de altura. Los nombres en fondo oscuro son salidas. De osc3 solo están las entradas.}
 
 \newcommand{\sidraxFiguraDerecha}{Grupo derecho de conectores del Sidrax, con la perilla de caos. De osc3 solo están las salidas.}
 
-\newcommand{\sidraxParchesIntro}{Los parches del Tetrax también sirven aquí. Estos aprovechan que hay más barras:}
+\newcommand{\sidraxParchesIntro}{Los parches del Tetrax también sirven aquí. Los primeros aprovechan que hay más barras, y los dos últimos vienen de la guía de Josh Singer:}
 
 \newcommand{\sidraxParcheAltura}{De un naranjo al gris de la izquierda: el gesto en una barra mueve la altura de todas.}
 
@@ -150,9 +152,27 @@ Igual que en el Tetrax, los dos naranjos de cada oscilador se llaman gesto0 y ge
 
 \newcommand{\sidraxParcheGlitch}{De un rojo a un verde de osc3: glitch en la barra del medio.}
 
+\newcommand{\sidraxParcheVecino}{De un naranjo a un verde de la misma barra: una parte del gesto suena afinada y la otra con glitch.}
+
+\newcommand{\sidraxParcheRoto}{Unir los dos verdes de cada barra: todos los osciladores quedan con ambos glitch encendidos, y el Sidrax suena roto, con zumbidos, chasquidos y silencios.}
+
 \newcommand{\sidraxAudio}{La salida de audio es estéreo, por un conector TRS de 1/8\textquotedbl{} en la parte de atrás.
 
 Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm, igual que el Tetrax. Algunos tienen además baterías internas, que son opcionales.}
+
+\newcommand{\tituloGlitch}{Glitch}
+
+\newcommand{\sidraxGlitch}{Un oscilador sube hasta un límite y baja hasta otro. Los verdes son interruptores que reemplazan esos dos límites fijos por las ondas de otros dos osciladores. Mientras un verde está encendido, la altura y el timbre de esa barra dependen también de los deslizadores de esas otras dos.
+
+Cada barra tiene dos verdes, y cada uno elige una pareja distinta. Con ambos encendidos, se usa una tercera:}
+
+\newcommand{\tablaOscilador}{Oscilador}
+
+\newcommand{\tablaAmbos}{ambos}
+
+\newcommand{\sidraxGlitchDetalle}{El verde glitch0 se enciende con más de 1V, y glitch1 con menos de 3V. Por eso los naranjos sirven para encenderlos y apagarlos con el gesto, y también se encienden al tocar con el dedo la punta de un cable conectado a ellos.
+
+Esta explicación y los voltajes de este capítulo vienen de la guía no oficial de Josh Singer, disponible en \url{https://linktr.ee/ieat31415}.}
 
 % Clicker
 
@@ -160,21 +180,27 @@ Funciona con una batería de 9V, o con una fuente de poder de 12V con centro pos
 
 \newcommand{\clickerDescripcion}{Está hecho para sonidos muy breves. La idea es de Jan St. Werner, de Mouse on Mars, que quería el sonido del momento en que se activa una cuerda, y no el tono de la cuerda vibrando. Peter Blasser la convirtió en instrumento, y Jan St. Werner lo describe como una orquesta en un microsegundo. El texto original está en los anexos.
 
-Cada voz tiene un generador de envolvente, con ataque y decaimiento, y un ringler, un modulador en anillo inspirado en los circuitos de Rob Hordijk. Además, las dos voces se pueden modular entre sí.}
+Cada voz tiene un oscilador y una envolvente, y suena en su propio canal del estéreo: la izquierda en el izquierdo y la derecha en el derecho. Dos ringlers, moduladores en anillo inspirados en los circuitos de Rob Hordijk, combinan una voz con la otra.}
 
-\newcommand{\clickerBotones}{En el borde delantero hay tres botones. Dos son de disparo manual, uno para cada voz, y el del medio, de color azul, cambia entre los dos modos: el modo click, para ráfagas muy cortas, y el modo música, para sonidos más melódicos. La luz al centro del panel indica el modo: está prendida en el modo música y apagada en el modo click.
+\newcommand{\clickerBotones}{En el borde delantero hay tres botones. Dos son de disparo manual, uno para cada voz, y el del medio, de color azul, cambia entre los dos modos: el modo click, para ráfagas muy cortas, y el modo música, para sonidos más melódicos. Todo funciona igual en los dos, pero en el modo música los osciladores y las envolventes son mucho más lentos: una envolvente puede durar hasta 35 segundos, y en el modo click, hasta 1.5 segundos. La luz al centro del panel indica el modo: está prendida en el modo música y apagada en el modo click.
 
 Los botones son solo una de las formas de tocarlo: también se puede disparar con cables, desde otro instrumento o desde sí mismo.}
 
-\newcommand{\clickerPerillas}{Hay ocho perillas: tres por cada voz y dos al centro. No tienen nombres en el panel, así que aquí las numero de arriba hacia abajo, sin decir qué hace cada una. Lo mejor es probarlas de a una, disparando siempre la misma voz.}
+\newcommand{\clickerPerillas}{Hay ocho perillas, cuatro por cada voz, y son de dos tipos: simetría e influencia. Las cuatro de las esquinas son de simetría, y las cuatro del medio, en forma de rombo, son de influencia. Todas tienen su punto neutro al centro del recorrido, y son muy sensibles.
+
+La simetría reparte una onda entre su subida y su bajada, y al mismo tiempo cambia cuánto dura. Al centro, las dos partes son iguales y la onda es la más rápida. Hacia la izquierda se alarga la subida, y hacia la derecha se alarga la bajada. Arriba está la simetría de cada oscilador, que cambia su altura y su timbre: al centro está el sonido más agudo. Abajo está la simetría de cada envolvente, que cambia la duración y la forma del sonido: al centro están los clicks más cortos.
+
+La influencia controla la modulación cruzada, es decir, cuánto cambian los osciladores según lo que pasa en las dos voces. Las perillas de arriba y de la derecha del rombo son la influencia de las envolventes, y desvían hacia arriba o hacia abajo la altura del oscilador de la voz izquierda y de la derecha, respectivamente, mientras dura el sonido. Las perillas de la izquierda y de abajo son la influencia de los osciladores, y acercan el oscilador de la voz izquierda y de la derecha, respectivamente, al sonido del otro.}
 
 \newcommand{\clickerConectores}{Hay 13 conectores banana: seis por cada voz y una tierra común. Igual que en el Tetrax y el Sidrax, los colores fríos son entradas y los cálidos son salidas.}
 
-\newcommand{\clickerFuncionAzul}{control por voltaje (CV)}
+\newcommand{\clickerFuncionAzul}{modulación de la simetría}
 
 \newcommand{\clickerFuncionVerde}{disparo (trigger)}
 
-\newcommand{\clickerFuncionRojo}{voltaje de control (CV)}
+\newcommand{\clickerFuncionRojo}{fin de la subida de la envolvente}
+
+\newcommand{\clickerFuncionNaranjo}{oscilador o envolvente}
 
 \newcommand{\colorNegro}{Negro}
 
@@ -182,25 +208,27 @@ Los botones son solo una de las formas de tocarlo: también se puede disparar co
 
 \newcommand{\funcionNegro}{tierra común}
 
-\newcommand{\clickerConectoresDetalle}{Los dos lados son iguales y están en espejo, como muestra la figura \ref{fig:clicker}. Cada voz tiene dos entradas azules, una arriba y otra abajo, y entre ellas tres salidas rojas y una entrada verde. Una de las tres salidas es de un rojo más oscuro.
+\newcommand{\clickerConectoresDetalle}{Los dos lados son iguales y están en espejo, como muestra la figura \ref{fig:clicker}. El azul y el naranjo de arriba son del oscilador, y los demás son de la envolvente. Cada azul hace lo mismo que girar la perilla de simetría más cercana. Su punto neutro es 4.5V: un voltaje mayor equivale a girarla hacia la derecha, y uno menor, hacia la izquierda.
 
-Las entradas verdes aceptan disparos de otros instrumentos de Ciat-Lonbarde, de cajas de ritmos y de sistemas Eurorack. Para conectar equipos distintos, hay que unir también sus tierras, y para eso está el conector negro.}
+Los colores no significan lo mismo que en el Tetrax y el Sidrax: aquí la salida del oscilador es naranja, y el rojo avisa cuándo la envolvente termina de subir. En reposo el rojo entrega 7.5V, baja casi a cero cuando la voz se dispara, y vuelve a 7.5V al terminar la subida. El naranjo de la envolvente va de 0V a cerca de 5V, y el del oscilador se mueve 4.5V en torno a 5.75V.
 
-\newcommand{\clickerFigura}{Panel del Clicker, desde el punto de vista de quien toca, y abajo los tres botones del borde delantero. Los nombres son míos, no del fabricante, y se cuentan desde 0. Los nombres en fondo oscuro son salidas. El espacio vacío al centro es la luz.}
+Las entradas verdes se activan cerca de 3V, y aceptan disparos de otros instrumentos de Ciat-Lonbarde, de cajas de ritmos y de sistemas Eurorack. Solo vuelven a disparar durante la bajada de la envolvente, no durante la subida. Para conectar equipos distintos, hay que unir también sus tierras, y para eso está el conector negro.}
 
-\newcommand{\clickerParchesIntro}{Todos parten desde una salida roja, salvo el último:}
+\newcommand{\clickerFigura}{Panel del Clicker, desde el punto de vista de quien toca, y abajo los tres botones del borde delantero. Los nombres son míos, no del fabricante, y se cuentan desde 0. Los nombres en fondo oscuro son salidas. El nombre env es por envolvente. El espacio vacío entre las perillas del medio es la luz.}
 
-\newcommand{\clickerParcheDisparo}{De un rojo al verde de la otra voz: una voz dispara a la otra.}
+\newcommand{\clickerParchesIntro}{Los tres primeros vienen de la guía no oficial de Josh Singer, disponible en \url{https://linktr.ee/ieat31415}, que también es la fuente de las funciones y los voltajes de este capítulo:}
 
-\newcommand{\clickerParcheCiclo}{El anterior, más un cable de vuelta en la otra dirección: con suerte, el Clicker se dispara a sí mismo.}
+\newcommand{\clickerParcheCiclo}{Del rojo de cada voz al verde de la otra: el Clicker se dispara a sí mismo sin parar. Funciona si las dos simetrías de envolvente no están a la derecha del centro al mismo tiempo.}
 
-\newcommand{\clickerParcheCv}{De un rojo a un azul de la otra voz: una voz modula a la otra.}
+\newcommand{\clickerParcheCaja}{Del naranjo de arriba de cada voz al azul de arriba de la otra, en modo click: al disparar, suena ruido parecido a una caja de batería.}
+
+\newcommand{\clickerParcheEnvolvente}{Del naranjo de abajo de una voz al azul de abajo de la otra: la envolvente de una cambia la duración de la otra.}
 
 \newcommand{\clickerParcheGesto}{De un naranjo del Tetrax o del Sidrax a un verde del Clicker, con las tierras unidas: el gesto en una barra dispara un click.}
 
 \newcommand{\clickerAudio}{La salida de audio es estéreo, por un conector TRS de 1/8\textquotedbl{} en la parte de atrás, lejos de quien toca.
 
-La fuente de poder es de 12V, igual que en el Tetrax y el Sidrax, y se conecta al lado de la salida de audio. Al costado derecho tiene además un broche para una batería de 9V.}
+La fuente de poder es de 12V con centro positivo y conector de 5.5/2.1 mm, igual que en el Tetrax y el Sidrax, y se conecta al lado de la salida de audio. Al costado derecho tiene además un broche para una batería de 9V.}
 
 % anexos: los textos citados quedan en su idioma original
 
