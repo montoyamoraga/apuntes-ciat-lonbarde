@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 1229" width="840" height="1229" font-family="Helvetica, Arial, sans-serif">
+<title>Sidrax · Ciat-Lonbarde</title>
+<rect width="840" height="1229" fill="#ffffff"/>
+<text x="420" y="42" font-size="18" font-weight="bold" fill="#222222" text-anchor="middle">Sidrax · Ciat-Lonbarde</text>
+<rect x="117" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="128" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="156" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc0</text><text x="156" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="205" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="216" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="244" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc1</text><text x="244" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="293" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="304" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="332" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc2</text><text x="332" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="381" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="392" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="420" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc3</text><text x="420" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="469" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="480" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="508" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc4</text><text x="508" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="557" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="568" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="596" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc5</text><text x="596" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="645" y="62" width="78" height="174" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="656" y="73" width="56" height="120" rx="3" fill="#e3bd86" stroke="#222222"/>
+<text x="684" y="208" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc6</text><text x="684" y="222" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">barra</text>
+<rect x="117" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="153" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="144" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="156" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc0</text><text x="156" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="205" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="241" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="232" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="244" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc1</text><text x="244" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="293" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="329" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="320" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="332" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc2</text><text x="332" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="381" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="417" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="408" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="420" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc3</text><text x="420" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="469" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="505" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="496" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="508" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc4</text><text x="508" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="557" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="593" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="584" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="596" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc5</text><text x="596" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="645" y="262" width="78" height="154" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<rect x="681" y="275" width="6" height="96" rx="3" fill="#222222"/><rect x="672" y="317" width="24" height="12" rx="2" fill="#ffffff" stroke="#222222"/>
+<text x="684" y="388" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">osc6</text><text x="684" y="402" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">afinacion</text>
+<rect x="25" y="536" width="86" height="507" rx="8" fill="#dfe4e9"/>
+<text x="68" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc0</text>
+<rect x="113" y="536" width="86" height="507" rx="8" fill="#dfe4e9"/>
+<text x="156" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc1</text>
+<rect x="201" y="536" width="86" height="507" rx="8" fill="#dfe4e9"/>
+<text x="244" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc2</text>
+<rect x="289" y="618" width="86" height="425" rx="8" fill="#dfe4e9"/>
+<text x="332" y="631" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc3</text>
+<rect x="465" y="536" width="86" height="425" rx="8" fill="#dfe4e9"/>
+<text x="508" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc3</text>
+<rect x="553" y="536" width="86" height="507" rx="8" fill="#dfe4e9"/>
+<text x="596" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc4</text>
+<rect x="641" y="536" width="86" height="507" rx="8" fill="#dfe4e9"/>
+<text x="684" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc5</text>
+<rect x="729" y="536" width="86" height="507" rx="8" fill="#dfe4e9"/>
+<text x="772" y="549" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">osc6</text>
+<rect x="29" y="442" width="78" height="88" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="470" r="17" fill="#b4b8b8" stroke="#222222"/><circle cx="68" cy="470" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="502" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">principal</text><text x="68" y="516" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv_tono</text>
+<rect x="733" y="442" width="78" height="88" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="470" r="17" fill="#b4b8b8" stroke="#222222"/><circle cx="772" cy="470" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="772" y="502" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">principal</text><text x="772" y="516" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">cv_caos</text>
+<rect x="29" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="582" r="17" fill="#2fa565" stroke="#222222"/><circle cx="68" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="616" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="117" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="582" r="17" fill="#f47a35" stroke="#222222"/><circle cx="156" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="122" y="605" width="68" height="15" rx="3" fill="#222222"/><text x="156" y="616" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="205" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="582" r="17" fill="#2fa565" stroke="#222222"/><circle cx="244" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="244" y="616" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="469" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="508" cy="582" r="17" fill="#d0263a" stroke="#222222"/><circle cx="508" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="474" y="605" width="68" height="15" rx="3" fill="#222222"/><text x="508" y="616" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="557" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="596" cy="582" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="596" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="596" y="616" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="645" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="684" cy="582" r="17" fill="#f47a35" stroke="#222222"/><circle cx="684" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="650" y="605" width="68" height="15" rx="3" fill="#222222"/><text x="684" y="616" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="733" y="554" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="582" r="17" fill="#2fa565" stroke="#222222"/><circle cx="772" cy="582" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="772" y="616" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="29" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="664" r="17" fill="#f47a35" stroke="#222222"/><circle cx="68" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="687" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="698" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="117" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="664" r="17" fill="#2fa565" stroke="#222222"/><circle cx="156" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="156" y="698" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="205" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="664" r="17" fill="#d0263a" stroke="#222222"/><circle cx="244" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="210" y="687" width="68" height="15" rx="3" fill="#222222"/><text x="244" y="698" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="293" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="664" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="332" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="332" y="698" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="557" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="596" cy="664" r="17" fill="#f47a35" stroke="#222222"/><circle cx="596" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="562" y="687" width="68" height="15" rx="3" fill="#222222"/><text x="596" y="698" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="645" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="684" cy="664" r="17" fill="#2fa565" stroke="#222222"/><circle cx="684" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="684" y="698" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="733" y="636" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="664" r="17" fill="#f47a35" stroke="#222222"/><circle cx="772" cy="664" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="738" y="687" width="68" height="15" rx="3" fill="#222222"/><text x="772" y="698" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="29" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="746" r="17" fill="#2fa565" stroke="#222222"/><circle cx="68" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="780" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="117" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="746" r="17" fill="#d0263a" stroke="#222222"/><circle cx="156" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="122" y="769" width="68" height="15" rx="3" fill="#222222"/><text x="156" y="780" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="205" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="746" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="244" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="244" y="780" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="469" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="508" cy="746" r="17" fill="#f47a35" stroke="#222222"/><circle cx="508" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="474" y="769" width="68" height="15" rx="3" fill="#222222"/><text x="508" y="780" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="557" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="596" cy="746" r="17" fill="#2fa565" stroke="#222222"/><circle cx="596" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="596" y="780" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="645" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="684" cy="746" r="17" fill="#f47a35" stroke="#222222"/><circle cx="684" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="650" y="769" width="68" height="15" rx="3" fill="#222222"/><text x="684" y="780" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="733" y="718" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="746" r="17" fill="#2fa565" stroke="#222222"/><circle cx="772" cy="746" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="772" y="780" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="29" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="828" r="17" fill="#d0263a" stroke="#222222"/><circle cx="68" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="851" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="862" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="117" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="828" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="156" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="156" y="862" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="205" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="828" r="17" fill="#f47a35" stroke="#222222"/><circle cx="244" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="210" y="851" width="68" height="15" rx="3" fill="#222222"/><text x="244" y="862" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="293" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="828" r="17" fill="#2fa565" stroke="#222222"/><circle cx="332" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="332" y="862" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="557" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="596" cy="828" r="17" fill="#f47a35" stroke="#222222"/><circle cx="596" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="562" y="851" width="68" height="15" rx="3" fill="#222222"/><text x="596" y="862" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="645" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="684" cy="828" r="17" fill="#2fa565" stroke="#222222"/><circle cx="684" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="684" y="862" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="733" y="800" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="828" r="17" fill="#d0263a" stroke="#222222"/><circle cx="772" cy="828" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="738" y="851" width="68" height="15" rx="3" fill="#222222"/><text x="772" y="862" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="29" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="910" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="68" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="68" y="944" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="117" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="910" r="17" fill="#f47a35" stroke="#222222"/><circle cx="156" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="122" y="933" width="68" height="15" rx="3" fill="#222222"/><text x="156" y="944" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="205" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="910" r="17" fill="#2fa565" stroke="#222222"/><circle cx="244" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="244" y="944" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="469" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="508" cy="910" r="17" fill="#f47a35" stroke="#222222"/><circle cx="508" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="474" y="933" width="68" height="15" rx="3" fill="#222222"/><text x="508" y="944" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="557" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="596" cy="910" r="17" fill="#2fa565" stroke="#222222"/><circle cx="596" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="596" y="944" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="645" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="684" cy="910" r="17" fill="#d0263a" stroke="#222222"/><circle cx="684" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="650" y="933" width="68" height="15" rx="3" fill="#222222"/><text x="684" y="944" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="733" y="882" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="910" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="772" cy="910" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="772" y="944" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="29" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="992" r="17" fill="#f47a35" stroke="#222222"/><circle cx="68" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="34" y="1015" width="68" height="15" rx="3" fill="#222222"/><text x="68" y="1026" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="117" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="156" cy="992" r="17" fill="#2fa565" stroke="#222222"/><circle cx="156" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="156" y="1026" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch0</text>
+<rect x="205" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="244" cy="992" r="17" fill="#f47a35" stroke="#222222"/><circle cx="244" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="210" y="1015" width="68" height="15" rx="3" fill="#222222"/><text x="244" y="1026" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto1</text>
+<rect x="293" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="332" cy="992" r="17" fill="#2fa565" stroke="#222222"/><circle cx="332" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="332" y="1026" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">glitch1</text>
+<rect x="557" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="596" cy="992" r="17" fill="#d0263a" stroke="#222222"/><circle cx="596" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="562" y="1015" width="68" height="15" rx="3" fill="#222222"/><text x="596" y="1026" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">triangulo</text>
+<rect x="645" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="684" cy="992" r="17" fill="#2f7fe0" stroke="#222222"/><circle cx="684" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<text x="684" y="1026" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fm</text>
+<rect x="733" y="964" width="78" height="76" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="992" r="17" fill="#f47a35" stroke="#222222"/><circle cx="772" cy="992" r="7" fill="#222222" stroke="#ffffff"/>
+<rect x="738" y="1015" width="68" height="15" rx="3" fill="#222222"/><text x="772" y="1026" font-size="11" font-weight="normal" fill="#ffffff" text-anchor="middle">gesto0</text>
+<rect x="29" y="1066" width="78" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="68" cy="1096" r="20" fill="#222222"/><line x1="68" y1="1090" x2="68" y2="1079" stroke="#ffffff" stroke-width="3"/>
+<text x="68" y="1130" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">principal</text><text x="68" y="1144" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">tono</text>
+<rect x="733" y="1066" width="78" height="92" rx="6" fill="#ffffff" stroke="#d5d9dd"/>
+<circle cx="772" cy="1096" r="20" fill="#222222"/><line x1="772" y1="1090" x2="772" y2="1079" stroke="#ffffff" stroke-width="3"/>
+<text x="772" y="1130" font-size="9" font-weight="normal" fill="#666666" text-anchor="middle">principal</text><text x="772" y="1144" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">caos</text>
+<text x="420" y="1184" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">nombre en fondo oscuro: salida</text>
+<text x="420" y="1202" font-size="11" font-weight="normal" fill="#222222" text-anchor="middle">fuera del dibujo: audio.estereo, alimentacion.bateria, alimentacion.fuente, alimentacion.encendido</text>
+</svg>

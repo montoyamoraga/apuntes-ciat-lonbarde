@@ -104,6 +104,79 @@ Funciona con una batería de 9V, o con una fuente de poder de 12V con centro pos
 
 \introSidrax
 
+Es el hermano melódico del Tetrax: tiene siete barras de madera en vez de cuatro, y cada una hace sonar su propio oscilador, de onda triangular. Según su descripción, tiene barras suficientes para construir melodías dulces, mientras el Tetrax se dedica a los bajos y a los timbres complejos. El texto original está en los anexos.
+
+Los dos comparten casi todo, así que este capítulo se concentra en lo que cambia.
+
+\section{Barras}
+
+Funcionan como en el Tetrax. Cada barra suena en un canal del estéreo al presionarla y en el otro al soltarla, y tiene un deslizador para la afinación fina de su oscilador.
+
+Con siete osciladores que se afinan por separado, el Sidrax permite armar una escala propia, con una nota por barra. Las siete barras van en grupos de dos, tres y dos, y los conectores ocupan los dos espacios que quedan entre los grupos.
+
+\section{Perillas}
+
+Son solo dos, y afectan a los siete osciladores a la vez: tono a la izquierda y caos a la derecha.
+
+Aquí está la gran diferencia con el Tetrax, que tiene dos de cada una para ajustar por separado la subida y la bajada de la onda. En el Sidrax, la perilla de tono es una sola y está dedicada a la altura.
+
+La perilla de caos aumenta de a poco la modulación entre los osciladores, y lleva el sonido desde triángulos puros hasta el ruido.
+
+\section{Conectores}
+
+Hay 44 conectores banana: seis por cada oscilador y dos principales. Los colores significan lo mismo que en el Tetrax.
+
+\begin{center}
+\begin{tabular}{llcl}
+\textbf{Color} & \textbf{Dirección} & \textbf{Cantidad} & \textbf{Función} \\
+\hline
+Gris & entrada & 2 & control externo de las perillas \\
+Azul & entrada & 7 & modulación de frecuencia (FM) \\
+Verde & entrada & 14 & glitch \\
+Rojo & salida & 7 & onda triangular del oscilador \\
+Naranjo & salida & 14 & gesto de presionar o soltar \\
+\end{tabular}
+\end{center}
+
+Los conectores están repartidos en dos grupos, que muestran las figuras \ref{fig:sidrax-izquierda} y \ref{fig:sidrax-derecha}. Cada grupo tiene arriba un gris, en paralelo con la perilla que está abajo.
+
+Cada columna corresponde a un oscilador, y todas repiten el mismo orden de colores que en el Tetrax: rojo, azul, naranjo, verde, naranjo, verde. También aquí cada columna parte en un lugar distinto, y se forman diagonales.
+
+El oscilador del medio, osc3, es especial, porque está repartido entre los dos grupos. Sus tres entradas son la última columna del grupo izquierdo, y sus tres salidas son la primera columna del grupo derecho.
+
+Igual que en el Tetrax, los dos naranjos de cada oscilador se llaman gesto0 y gesto1, sin decir cuál responde al presionar y cuál al soltar, porque puede cambiar de un instrumento a otro.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.65\textwidth]{imagenes/sidrax-conectores-izquierda.png}
+\caption{Grupo izquierdo de conectores del Sidrax, con la perilla de tono. Los nombres en fondo oscuro son salidas. De osc3 solo están las entradas.}
+\label{fig:sidrax-izquierda}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.65\textwidth]{imagenes/sidrax-conectores-derecha.png}
+\caption{Grupo derecho de conectores del Sidrax, con la perilla de caos. De osc3 solo están las salidas.}
+\label{fig:sidrax-derecha}
+\end{figure}
+
+\section{Parches para empezar}
+
+Los parches del Tetrax también sirven aquí. Estos aprovechan que hay más barras:
+
+\begin{itemize}
+	\item De un naranjo al gris de la izquierda: el gesto en una barra mueve la altura de todas.
+	\item De un naranjo al gris de la derecha: una barra controla el caos, y las otras seis quedan para la melodía.
+	\item De un rojo del grupo derecho a un azul del grupo izquierdo: una barra modula la frecuencia de otra al otro lado del instrumento.
+	\item De un rojo a un verde de osc3: glitch en la barra del medio.
+\end{itemize}
+
+\section{Audio y alimentación}
+
+La salida de audio es estéreo, por un conector minijack en la parte de atrás.
+
+Funciona con una batería de 9V, o con una fuente de poder de 12V con centro positivo y conector de 5.5/2.1 mm, igual que el Tetrax. Algunos tienen además baterías internas, que son opcionales.
+
 \chapter{Quatrax}
 
 \chapter{Deerhorn}
