@@ -1,0 +1,137 @@
+# Tetrax Organ, de Ciat-Lonbarde.
+#
+# Fuentes, descripciones de tiendas:
+#   https://patch-point.com/products/ciat-lonbarde-tetrax-organ
+#   https://analoguehaven.com/ciat-lonbarde/tetrax-organ
+#
+# Los nombres de secciones, conectores y controles son nuestros.
+#
+# Los pares que no se distinguen a simple vista van numerados, por ejemplo
+# gesto0 y gesto1. El número solo indica posición, no función: cuál hace
+# qué puede cambiar de un Tetrax a otro.
+#
+# Por revisar con el instrumento en la mano:
+#   - rangos de voltaje de los conectores banana
+instrumento: tetrax
+fabricante: Ciat-Lonbarde
+notas: >-
+  Órgano de cuatro barras de madera. Cada barra se presiona para hacer sonar
+  su propio oscilador. La onda es un triángulo cuya subida y bajada se ajustan
+  por separado, y de ahí viene su timbre: por eso hay dos perillas principales de
+  tono y dos de caos. Los colores fríos (azul, verde, gris) son entradas y los
+  cálidos (rojo, naranjo) son salidas. Son 28 conectores banana: 6 por barra
+  y 4 principales.
+
+secciones:
+  # Las cuatro barras son iguales. Por barra:
+  #   gesto0, gesto1        voltaje del gesto: uno al presionar y el otro al soltar
+  #   triangulo             salida directa del oscilador
+  #   glitch0, glitch1      cambian los límites entre los que oscila la onda,
+  #                         conectándolos a la salida de otro oscilador
+  #   fm                    modulación de frecuencia
+  osc0:
+    tipo: oscilador
+    controles:
+      barra: {tipo: barra, gesto: presion}
+      afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
+    conectores:
+      gesto0: {clase: banana, color: naranjo, direccion: salida}
+      gesto1: {clase: banana, color: naranjo, direccion: salida}
+      triangulo: {clase: banana, color: rojo, direccion: salida}
+      glitch0: {clase: banana, color: verde, direccion: entrada}
+      glitch1: {clase: banana, color: verde, direccion: entrada}
+      fm: {clase: banana, color: azul, direccion: entrada}
+
+  osc1:
+    tipo: oscilador
+    controles:
+      barra: {tipo: barra, gesto: presion}
+      afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
+    conectores:
+      gesto0: {clase: banana, color: naranjo, direccion: salida}
+      gesto1: {clase: banana, color: naranjo, direccion: salida}
+      triangulo: {clase: banana, color: rojo, direccion: salida}
+      glitch0: {clase: banana, color: verde, direccion: entrada}
+      glitch1: {clase: banana, color: verde, direccion: entrada}
+      fm: {clase: banana, color: azul, direccion: entrada}
+
+  osc2:
+    tipo: oscilador
+    controles:
+      barra: {tipo: barra, gesto: presion}
+      afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
+    conectores:
+      gesto0: {clase: banana, color: naranjo, direccion: salida}
+      gesto1: {clase: banana, color: naranjo, direccion: salida}
+      triangulo: {clase: banana, color: rojo, direccion: salida}
+      glitch0: {clase: banana, color: verde, direccion: entrada}
+      glitch1: {clase: banana, color: verde, direccion: entrada}
+      fm: {clase: banana, color: azul, direccion: entrada}
+
+  osc3:
+    tipo: oscilador
+    controles:
+      barra: {tipo: barra, gesto: presion}
+      afinacion: {tipo: deslizador, notas: "afinación fina, dentro de la barra"}
+    conectores:
+      gesto0: {clase: banana, color: naranjo, direccion: salida}
+      gesto1: {clase: banana, color: naranjo, direccion: salida}
+      triangulo: {clase: banana, color: rojo, direccion: salida}
+      glitch0: {clase: banana, color: verde, direccion: entrada}
+      glitch1: {clase: banana, color: verde, direccion: entrada}
+      fm: {clase: banana, color: azul, direccion: entrada}
+
+  # Afecta a los cuatro osciladores a la vez.
+  # En cada par, una perilla ajusta la subida del triángulo y la otra la bajada.
+  # Cada conector gris es una entrada en paralelo con su perilla.
+  # En el panel, tanto en las perillas como en los conectores grises, los dos de
+  # la izquierda son de tono y los dos de la derecha son de caos.
+  principal:
+    tipo: control principal
+    notas: >-
+      El caos aumenta de a poco la modulación entre los osciladores, y lleva
+      el sonido desde tonos puros hasta ruido.
+    controles:
+      tono0: {tipo: perilla}
+      tono1: {tipo: perilla}
+      caos0: {tipo: perilla}
+      caos1: {tipo: perilla}
+    conectores:
+      cv_tono0: {clase: banana, color: gris, direccion: entrada}
+      cv_tono1: {clase: banana, color: gris, direccion: entrada}
+      cv_caos0: {clase: banana, color: gris, direccion: entrada}
+      cv_caos1: {clase: banana, color: gris, direccion: entrada}
+
+  audio:
+    tipo: salida de audio
+    notas: Cada barra suena en un canal al presionarla y en el otro al soltarla.
+    conectores:
+      estereo: {clase: minijack estéreo, direccion: salida, notas: en la parte de atrás}
+
+  alimentacion:
+    tipo: alimentación
+    notas: Funciona con una batería de 9 V o con una fuente de poder de 12 V.
+    controles:
+      encendido: {tipo: interruptor}
+    conectores:
+      bateria: {clase: broche de batería de 9 V, direccion: entrada}
+      fuente: {clase: "conector DC 5.5/2.1 mm", direccion: entrada, notas: "12 V, centro positivo"}
+
+interfaz:
+  # Vista de frente, según una foto. Hay dos barras a cada lado de la matriz.
+  - fila: [osc0.barra, osc1.barra, osc2.barra, osc3.barra]
+  - fila: [osc0.afinacion, osc1.afinacion, osc2.afinacion, osc3.afinacion]
+  # Una columna por oscilador, con los grises arriba. Todas repiten el mismo orden:
+  # rojo, azul, naranjo, verde, naranjo, verde. Cada columna parte un lugar más
+  # adelante que la anterior, y por eso los colores forman diagonales.
+  # En ese orden, el primer naranjo es gesto0 y el primer verde es glitch0.
+  - matriz:
+      - [principal.cv_tono0, principal.cv_tono1, principal.cv_caos0, principal.cv_caos1]
+      - [osc0.triangulo, osc1.fm, osc2.gesto0, osc3.glitch0]
+      - [osc0.fm, osc1.gesto0, osc2.glitch0, osc3.gesto1]
+      - [osc0.gesto0, osc1.glitch0, osc2.gesto1, osc3.glitch1]
+      - [osc0.glitch0, osc1.gesto1, osc2.glitch1, osc3.triangulo]
+      - [osc0.gesto1, osc1.glitch1, osc2.triangulo, osc3.fm]
+      - [osc0.glitch1, osc1.triangulo, osc2.fm, osc3.gesto0]
+  # Abajo, dos perillas a cada lado de la matriz: tono a la izquierda, caos a la derecha.
+  - fila: [principal.tono0, principal.tono1, principal.caos0, principal.caos1]
